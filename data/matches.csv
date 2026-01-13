@@ -1,0 +1,1001 @@
+match_id,date,team1,team2,venue,team1_score,team1_wickets,team1_overs,team2_score,team2_wickets,team2_overs,winner,margin,toss_winner,toss_decision
+1,2025-05-23,England,Pakistan,The Oval,307,3,50.0,252,7,50.0,England,55 runs,Pakistan,bat
+2,2024-05-30,New Zealand,Sri Lanka,Lord's,203,3,50.0,180,4,50.0,New Zealand,23 runs,New Zealand,bowl
+3,2025-05-10,West Indies,Pakistan,Wankhede,251,8,50.0,368,8,50.0,Pakistan,2 wickets,West Indies,bowl
+4,2023-12-01,West Indies,Australia,Lord's,377,9,50.0,160,8,50.0,West Indies,217 runs,West Indies,bowl
+5,2024-07-20,Afghanistan,Australia,Gabba,354,4,50.0,183,6,50.0,Afghanistan,171 runs,Australia,bat
+6,2022-11-27,New Zealand,Sri Lanka,Old Trafford,371,10,38.11111623095549,216,10,35.303397224765654,New Zealand,155 runs,Sri Lanka,bowl
+7,2023-03-29,India,New Zealand,Newlands,209,7,50.0,355,7,50.0,New Zealand,3 wickets,New Zealand,bowl
+8,2023-12-19,India,England,SCG,278,9,50.0,156,4,50.0,India,122 runs,England,bat
+9,2025-07-21,England,West Indies,Old Trafford,346,9,50.0,167,9,50.0,England,179 runs,West Indies,bowl
+10,2025-04-16,Sri Lanka,India,The Oval,318,8,50.0,364,7,50.0,India,3 wickets,Sri Lanka,bat
+11,2024-10-24,West Indies,Afghanistan,Headingley,381,4,50.0,369,3,50.0,West Indies,12 runs,Afghanistan,bowl
+12,2024-06-18,South Africa,New Zealand,Wankhede,247,7,50.0,170,9,50.0,South Africa,77 runs,South Africa,bat
+13,2025-09-01,Afghanistan,Australia,The Oval,302,4,50.0,244,9,50.0,Afghanistan,58 runs,Australia,bowl
+14,2025-07-29,Australia,New Zealand,Gabba,351,7,50.0,160,10,44.423854152167166,Australia,191 runs,New Zealand,bowl
+15,2025-06-03,Bangladesh,India,Newlands,199,5,50.0,274,9,50.0,India,1 wickets,India,bowl
+16,2024-01-31,West Indies,New Zealand,Lord's,259,6,50.0,184,4,50.0,West Indies,75 runs,West Indies,bat
+17,2025-11-12,England,South Africa,Old Trafford,186,5,50.0,206,6,50.0,South Africa,4 wickets,England,bowl
+18,2023-11-23,England,India,Wankhede,354,6,50.0,289,7,50.0,England,65 runs,England,bowl
+19,2025-11-09,Afghanistan,Bangladesh,SCG,151,9,50.0,309,5,50.0,Bangladesh,5 wickets,Afghanistan,bowl
+20,2024-06-29,India,South Africa,The Oval,190,9,50.0,204,3,50.0,South Africa,7 wickets,South Africa,bat
+21,2024-09-12,New Zealand,Afghanistan,Wankhede,238,8,50.0,322,4,50.0,Afghanistan,6 wickets,New Zealand,bat
+22,2024-07-12,West Indies,Sri Lanka,The Oval,160,10,40.596214756693996,179,9,50.0,Sri Lanka,1 wickets,Sri Lanka,bat
+23,2023-08-14,Sri Lanka,India,Old Trafford,389,9,50.0,257,10,38.13759801934479,Sri Lanka,132 runs,India,bowl
+24,2023-10-26,Pakistan,India,Lord's,174,6,50.0,278,6,50.0,India,4 wickets,India,bat
+25,2025-06-06,Pakistan,South Africa,Gabba,219,6,50.0,322,10,40.31452204658382,South Africa,0 wickets,Pakistan,bowl
+26,2023-06-25,West Indies,Pakistan,Lord's,335,8,50.0,322,8,50.0,West Indies,13 runs,Pakistan,bowl
+27,2024-09-18,India,Afghanistan,Old Trafford,252,5,50.0,314,3,50.0,Afghanistan,7 wickets,India,bowl
+28,2023-10-13,South Africa,West Indies,Wankhede,241,6,50.0,347,6,50.0,West Indies,4 wickets,West Indies,bowl
+29,2023-12-26,India,Australia,Old Trafford,287,6,50.0,331,5,50.0,Australia,5 wickets,Australia,bat
+30,2024-07-17,Pakistan,New Zealand,Gabba,326,6,50.0,263,3,50.0,Pakistan,63 runs,New Zealand,bat
+31,2023-02-28,England,South Africa,Eden Gardens,174,9,50.0,272,6,50.0,South Africa,4 wickets,England,bowl
+32,2023-07-11,West Indies,New Zealand,The Oval,316,6,50.0,230,4,50.0,West Indies,86 runs,New Zealand,bat
+33,2023-11-19,Sri Lanka,India,The Oval,336,4,50.0,315,7,50.0,Sri Lanka,21 runs,Sri Lanka,bowl
+34,2025-02-02,New Zealand,Australia,SCG,282,9,50.0,294,4,50.0,Australia,6 wickets,Australia,bat
+35,2024-11-02,South Africa,New Zealand,Gabba,296,6,50.0,310,10,41.091179357874076,New Zealand,0 wickets,New Zealand,bat
+36,2024-04-12,New Zealand,Australia,Eden Gardens,271,4,50.0,320,4,50.0,Australia,6 wickets,New Zealand,bat
+37,2023-12-29,West Indies,Bangladesh,Eden Gardens,286,9,50.0,195,8,50.0,West Indies,91 runs,West Indies,bowl
+38,2023-07-11,New Zealand,England,The Oval,287,10,38.92687690908097,199,3,50.0,New Zealand,88 runs,England,bat
+39,2023-04-16,Sri Lanka,Pakistan,Eden Gardens,325,10,42.525644934325044,195,10,45.75038826174048,Sri Lanka,130 runs,Pakistan,bowl
+40,2024-06-27,India,West Indies,The Oval,380,6,50.0,227,9,50.0,India,153 runs,West Indies,bowl
+41,2024-07-31,Pakistan,Bangladesh,Eden Gardens,277,5,50.0,234,5,50.0,Pakistan,43 runs,Pakistan,bowl
+42,2025-03-18,India,England,Old Trafford,251,6,50.0,177,9,50.0,India,74 runs,India,bowl
+43,2024-06-07,Sri Lanka,Afghanistan,MCG,215,6,50.0,330,10,38.25727751356695,Afghanistan,0 wickets,Sri Lanka,bowl
+44,2024-03-05,England,Pakistan,The Oval,395,4,50.0,239,3,50.0,England,156 runs,England,bowl
+45,2023-03-08,Sri Lanka,England,Gabba,290,9,50.0,224,8,50.0,Sri Lanka,66 runs,England,bowl
+46,2024-06-18,Afghanistan,India,Gabba,180,7,50.0,251,3,50.0,India,7 wickets,Afghanistan,bowl
+47,2024-05-23,New Zealand,Bangladesh,Gabba,293,4,50.0,223,4,50.0,New Zealand,70 runs,Bangladesh,bowl
+48,2025-10-20,India,Pakistan,Old Trafford,376,4,50.0,329,7,50.0,India,47 runs,Pakistan,bowl
+49,2023-10-23,South Africa,India,Wankhede,215,8,50.0,205,8,50.0,South Africa,10 runs,India,bowl
+50,2023-12-14,New Zealand,England,Gabba,166,5,50.0,384,7,50.0,England,3 wickets,New Zealand,bat
+51,2023-01-20,South Africa,Australia,Gabba,171,6,50.0,188,6,50.0,Australia,4 wickets,Australia,bowl
+52,2025-04-25,Bangladesh,Afghanistan,Newlands,281,10,37.84115792887815,254,7,50.0,Bangladesh,27 runs,Afghanistan,bowl
+53,2024-10-05,Australia,India,Headingley,293,3,50.0,324,3,50.0,India,7 wickets,Australia,bowl
+54,2024-03-19,West Indies,Pakistan,Old Trafford,185,4,50.0,399,4,50.0,Pakistan,6 wickets,West Indies,bat
+55,2024-02-04,South Africa,Bangladesh,The Oval,156,9,50.0,241,3,50.0,Bangladesh,7 wickets,South Africa,bowl
+56,2025-07-31,New Zealand,India,SCG,168,7,50.0,252,6,50.0,India,4 wickets,India,bat
+57,2023-10-04,Bangladesh,Afghanistan,Wankhede,379,9,50.0,357,4,50.0,Bangladesh,22 runs,Afghanistan,bowl
+58,2025-09-22,Australia,India,Newlands,353,3,50.0,262,10,35.931999740601015,Australia,91 runs,India,bat
+59,2023-04-19,Afghanistan,England,MCG,222,4,50.0,310,9,50.0,England,1 wickets,England,bat
+60,2024-03-30,India,Bangladesh,Lord's,339,8,50.0,372,8,50.0,Bangladesh,2 wickets,India,bat
+61,2024-05-22,Pakistan,India,Old Trafford,328,5,50.0,193,6,50.0,Pakistan,135 runs,Pakistan,bowl
+62,2024-07-30,Australia,New Zealand,Headingley,369,5,50.0,159,10,38.709499473974255,Australia,210 runs,New Zealand,bowl
+63,2025-08-19,England,India,The Oval,330,4,50.0,248,9,50.0,England,82 runs,India,bowl
+64,2025-07-27,India,Afghanistan,Eden Gardens,318,10,36.108067396164714,336,6,50.0,Afghanistan,4 wickets,Afghanistan,bowl
+65,2025-07-03,West Indies,Afghanistan,Lord's,304,10,41.58989583440966,152,7,50.0,West Indies,152 runs,West Indies,bowl
+66,2023-04-13,Sri Lanka,South Africa,Old Trafford,259,3,50.0,380,3,50.0,South Africa,7 wickets,South Africa,bat
+67,2023-05-06,England,West Indies,MCG,185,9,50.0,283,7,50.0,West Indies,3 wickets,West Indies,bat
+68,2025-04-13,Australia,South Africa,Lord's,258,8,50.0,383,3,50.0,South Africa,7 wickets,South Africa,bat
+69,2025-11-06,India,Sri Lanka,Old Trafford,362,4,50.0,269,3,50.0,India,93 runs,Sri Lanka,bowl
+70,2024-01-04,India,England,The Oval,268,6,50.0,231,8,50.0,India,37 runs,India,bat
+71,2023-11-09,New Zealand,Sri Lanka,The Oval,308,10,46.734964488381564,389,7,50.0,Sri Lanka,3 wickets,New Zealand,bowl
+72,2024-04-15,Afghanistan,India,Gabba,190,6,50.0,349,7,50.0,India,3 wickets,Afghanistan,bowl
+73,2023-03-07,Afghanistan,New Zealand,The Oval,233,4,50.0,267,4,50.0,New Zealand,6 wickets,New Zealand,bowl
+74,2025-01-14,India,Afghanistan,Lord's,377,10,43.870582433712634,321,9,50.0,India,56 runs,India,bat
+75,2024-02-01,Sri Lanka,India,Headingley,360,5,50.0,187,9,50.0,Sri Lanka,173 runs,Sri Lanka,bowl
+76,2023-04-08,India,West Indies,Old Trafford,390,4,50.0,154,6,50.0,India,236 runs,West Indies,bowl
+77,2025-01-01,Sri Lanka,West Indies,Newlands,204,4,50.0,397,8,50.0,West Indies,2 wickets,Sri Lanka,bat
+78,2024-06-03,New Zealand,Australia,The Oval,278,3,50.0,177,9,50.0,New Zealand,101 runs,Australia,bowl
+79,2023-08-26,Australia,Bangladesh,MCG,173,8,50.0,298,9,50.0,Bangladesh,1 wickets,Bangladesh,bat
+80,2023-06-04,Sri Lanka,England,Old Trafford,376,3,50.0,339,8,50.0,Sri Lanka,37 runs,England,bat
+81,2023-11-16,South Africa,India,Lord's,204,10,39.59105282763124,300,8,50.0,India,2 wickets,India,bat
+82,2024-09-22,England,West Indies,Eden Gardens,287,5,50.0,263,9,50.0,England,24 runs,West Indies,bowl
+83,2025-05-10,Sri Lanka,South Africa,Gabba,303,10,47.10445616510517,292,9,50.0,Sri Lanka,11 runs,Sri Lanka,bowl
+84,2025-05-18,West Indies,India,Newlands,320,3,50.0,290,9,50.0,West Indies,30 runs,India,bowl
+85,2022-12-24,England,India,Old Trafford,382,5,50.0,285,10,38.61207242298485,England,97 runs,England,bowl
+86,2023-06-26,New Zealand,Bangladesh,Newlands,376,4,50.0,316,6,50.0,New Zealand,60 runs,Bangladesh,bat
+87,2023-01-20,Pakistan,England,Wankhede,325,9,50.0,303,9,50.0,Pakistan,22 runs,Pakistan,bat
+88,2023-12-18,Australia,Afghanistan,MCG,337,7,50.0,267,4,50.0,Australia,70 runs,Australia,bowl
+89,2025-07-27,India,New Zealand,Lord's,228,3,50.0,260,9,50.0,New Zealand,1 wickets,India,bat
+90,2024-07-30,England,Australia,SCG,195,3,50.0,221,3,50.0,Australia,7 wickets,England,bowl
+91,2024-11-23,Afghanistan,Australia,Old Trafford,264,9,50.0,173,7,50.0,Afghanistan,91 runs,Afghanistan,bat
+92,2024-02-05,New Zealand,England,Gabba,382,4,50.0,393,6,50.0,England,4 wickets,England,bat
+93,2024-07-03,West Indies,Australia,The Oval,203,10,48.20735196396282,247,5,50.0,Australia,5 wickets,West Indies,bowl
+94,2023-12-21,New Zealand,Sri Lanka,Lord's,391,9,50.0,213,10,35.812532935284835,New Zealand,178 runs,Sri Lanka,bat
+95,2025-10-27,Pakistan,Afghanistan,Lord's,226,7,50.0,201,10,42.59446975792403,Pakistan,25 runs,Pakistan,bat
+96,2024-12-27,South Africa,Pakistan,MCG,386,8,50.0,232,3,50.0,South Africa,154 runs,Pakistan,bat
+97,2024-09-22,India,Afghanistan,Gabba,208,9,50.0,191,7,50.0,India,17 runs,India,bowl
+98,2025-11-12,Sri Lanka,Afghanistan,The Oval,236,4,50.0,272,7,50.0,Afghanistan,3 wickets,Sri Lanka,bowl
+99,2024-12-31,Bangladesh,West Indies,Gabba,192,6,50.0,329,9,50.0,West Indies,1 wickets,Bangladesh,bowl
+100,2023-08-31,Bangladesh,Pakistan,The Oval,191,6,50.0,359,9,50.0,Pakistan,1 wickets,Bangladesh,bat
+101,2025-03-05,Sri Lanka,Afghanistan,Eden Gardens,289,5,50.0,371,5,50.0,Afghanistan,5 wickets,Sri Lanka,bat
+102,2024-04-18,Australia,England,Headingley,287,6,50.0,248,9,50.0,Australia,39 runs,England,bowl
+103,2023-04-16,India,Sri Lanka,Eden Gardens,214,5,50.0,397,7,50.0,Sri Lanka,3 wickets,Sri Lanka,bowl
+104,2024-11-15,New Zealand,India,The Oval,157,4,50.0,302,4,50.0,India,6 wickets,India,bat
+105,2022-12-13,New Zealand,England,Newlands,185,5,50.0,222,6,50.0,England,4 wickets,New Zealand,bat
+106,2024-05-26,West Indies,India,The Oval,350,6,50.0,167,10,43.936307623917656,West Indies,183 runs,West Indies,bat
+107,2023-10-08,Australia,Afghanistan,MCG,353,7,50.0,192,7,50.0,Australia,161 runs,Australia,bat
+108,2023-06-14,Sri Lanka,Afghanistan,Eden Gardens,393,4,50.0,311,4,50.0,Sri Lanka,82 runs,Afghanistan,bowl
+109,2023-05-18,New Zealand,Pakistan,Eden Gardens,166,8,50.0,352,8,50.0,Pakistan,2 wickets,Pakistan,bowl
+110,2025-08-10,Australia,Pakistan,Gabba,157,7,50.0,336,5,50.0,Pakistan,5 wickets,Australia,bowl
+111,2025-09-07,Pakistan,Bangladesh,The Oval,378,8,50.0,285,10,42.65651269181478,Pakistan,93 runs,Pakistan,bat
+112,2024-12-30,New Zealand,Sri Lanka,Lord's,202,3,50.0,275,4,50.0,Sri Lanka,6 wickets,Sri Lanka,bowl
+113,2024-01-19,Australia,England,The Oval,310,9,50.0,218,6,50.0,Australia,92 runs,Australia,bat
+114,2025-02-26,Bangladesh,South Africa,Gabba,213,3,50.0,335,6,50.0,South Africa,4 wickets,Bangladesh,bowl
+115,2025-02-26,West Indies,Australia,MCG,304,4,50.0,284,8,50.0,West Indies,20 runs,West Indies,bowl
+116,2023-01-27,Australia,New Zealand,MCG,292,5,50.0,382,5,50.0,New Zealand,5 wickets,Australia,bowl
+117,2023-07-12,Australia,West Indies,Wankhede,230,7,50.0,318,5,50.0,West Indies,5 wickets,West Indies,bat
+118,2025-06-21,Afghanistan,Pakistan,SCG,319,10,48.61764333378446,268,6,50.0,Afghanistan,51 runs,Afghanistan,bat
+119,2023-08-16,South Africa,Afghanistan,Wankhede,285,5,50.0,324,4,50.0,Afghanistan,6 wickets,South Africa,bowl
+120,2025-05-03,New Zealand,Pakistan,Eden Gardens,262,9,50.0,235,4,50.0,New Zealand,27 runs,Pakistan,bowl
+121,2024-09-30,Afghanistan,New Zealand,Lord's,254,3,50.0,294,7,50.0,New Zealand,3 wickets,New Zealand,bowl
+122,2023-09-25,Sri Lanka,New Zealand,Headingley,387,9,50.0,371,9,50.0,Sri Lanka,16 runs,New Zealand,bowl
+123,2023-07-12,Sri Lanka,England,MCG,284,5,50.0,331,8,50.0,England,2 wickets,Sri Lanka,bowl
+124,2024-09-01,India,Afghanistan,Eden Gardens,332,7,50.0,273,9,50.0,India,59 runs,India,bowl
+125,2023-05-23,West Indies,India,SCG,274,4,50.0,307,3,50.0,India,7 wickets,West Indies,bowl
+126,2025-06-01,Australia,Bangladesh,MCG,201,10,49.75329471056148,235,7,50.0,Bangladesh,3 wickets,Australia,bowl
+127,2022-11-29,New Zealand,Bangladesh,Lord's,198,3,50.0,229,6,50.0,Bangladesh,4 wickets,Bangladesh,bowl
+128,2024-06-21,West Indies,Australia,Wankhede,227,3,50.0,391,10,36.30875005885557,Australia,0 wickets,West Indies,bowl
+129,2022-12-29,Australia,India,Wankhede,309,4,50.0,356,6,50.0,India,4 wickets,India,bowl
+130,2023-08-17,Pakistan,Afghanistan,Headingley,182,8,50.0,263,5,50.0,Afghanistan,5 wickets,Pakistan,bowl
+131,2025-06-28,England,Australia,Headingley,337,10,45.00087443020024,341,3,50.0,Australia,7 wickets,Australia,bat
+132,2025-10-05,England,India,The Oval,349,3,50.0,239,4,50.0,England,110 runs,England,bat
+133,2024-11-28,India,New Zealand,Headingley,252,8,50.0,162,7,50.0,India,90 runs,India,bat
+134,2023-11-08,England,West Indies,Lord's,293,8,50.0,193,3,50.0,England,100 runs,England,bowl
+135,2023-03-31,West Indies,Bangladesh,Gabba,342,8,50.0,228,7,50.0,West Indies,114 runs,West Indies,bat
+136,2024-05-15,New Zealand,West Indies,SCG,239,3,50.0,211,8,50.0,New Zealand,28 runs,West Indies,bat
+137,2023-05-05,England,South Africa,SCG,396,6,50.0,177,9,50.0,England,219 runs,South Africa,bat
+138,2023-08-26,India,New Zealand,Lord's,263,5,50.0,181,8,50.0,India,82 runs,New Zealand,bowl
+139,2024-08-11,Bangladesh,Australia,Gabba,341,7,50.0,291,7,50.0,Bangladesh,50 runs,Australia,bat
+140,2023-01-01,England,India,Headingley,394,9,50.0,193,6,50.0,England,201 runs,England,bowl
+141,2024-11-17,South Africa,England,MCG,178,3,50.0,179,6,50.0,England,4 wickets,England,bowl
+142,2025-07-31,West Indies,South Africa,MCG,246,3,50.0,153,4,50.0,West Indies,93 runs,West Indies,bowl
+143,2024-07-26,Afghanistan,Australia,Old Trafford,195,9,50.0,263,8,50.0,Australia,2 wickets,Australia,bat
+144,2024-03-11,South Africa,Australia,SCG,266,8,50.0,184,7,50.0,South Africa,82 runs,Australia,bowl
+145,2025-03-04,Bangladesh,England,Eden Gardens,177,3,50.0,178,4,50.0,England,6 wickets,England,bat
+146,2025-04-12,South Africa,Australia,MCG,178,9,50.0,240,4,50.0,Australia,6 wickets,Australia,bat
+147,2024-07-23,Afghanistan,Australia,Gabba,212,6,50.0,308,5,50.0,Australia,5 wickets,Afghanistan,bowl
+148,2023-09-13,New Zealand,Afghanistan,Wankhede,278,7,50.0,209,3,50.0,New Zealand,69 runs,New Zealand,bat
+149,2023-09-05,West Indies,Pakistan,Headingley,313,4,50.0,317,6,50.0,Pakistan,4 wickets,Pakistan,bat
+150,2025-01-25,New Zealand,West Indies,Gabba,299,3,50.0,236,4,50.0,New Zealand,63 runs,New Zealand,bat
+151,2024-08-09,Afghanistan,Pakistan,Wankhede,387,10,36.81075187066398,366,4,50.0,Afghanistan,21 runs,Pakistan,bat
+152,2023-05-15,Bangladesh,Afghanistan,Headingley,167,7,50.0,258,10,46.00945675555265,Afghanistan,0 wickets,Afghanistan,bat
+153,2025-03-12,South Africa,Afghanistan,Headingley,249,5,50.0,275,5,50.0,Afghanistan,5 wickets,South Africa,bowl
+154,2025-01-20,South Africa,Bangladesh,MCG,376,6,50.0,355,10,49.45098030692012,South Africa,21 runs,Bangladesh,bat
+155,2023-10-22,South Africa,West Indies,Newlands,361,6,50.0,381,8,50.0,West Indies,2 wickets,South Africa,bat
+156,2023-08-12,Pakistan,Bangladesh,The Oval,280,3,50.0,318,4,50.0,Bangladesh,6 wickets,Bangladesh,bowl
+157,2024-06-17,England,India,Newlands,264,5,50.0,174,10,36.37638819682686,England,90 runs,India,bat
+158,2025-08-22,Australia,Pakistan,SCG,316,7,50.0,340,3,50.0,Pakistan,7 wickets,Pakistan,bowl
+159,2025-06-25,New Zealand,Bangladesh,Lord's,353,5,50.0,289,7,50.0,New Zealand,64 runs,New Zealand,bat
+160,2025-04-23,Australia,Sri Lanka,MCG,242,5,50.0,316,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bat
+161,2024-02-26,Pakistan,New Zealand,Eden Gardens,298,7,50.0,184,4,50.0,Pakistan,114 runs,Pakistan,bat
+162,2024-02-03,Pakistan,India,Eden Gardens,195,4,50.0,195,10,43.744024836546735,Tie,Tie,India,bowl
+163,2023-03-26,South Africa,Sri Lanka,Wankhede,224,8,50.0,284,10,41.55431681397412,Sri Lanka,0 wickets,South Africa,bowl
+164,2024-08-31,England,South Africa,Lord's,192,4,50.0,348,3,50.0,South Africa,7 wickets,England,bat
+165,2025-03-05,West Indies,Pakistan,The Oval,227,10,47.608997289925746,156,6,50.0,West Indies,71 runs,West Indies,bowl
+166,2023-03-25,Australia,Bangladesh,Eden Gardens,351,4,50.0,254,3,50.0,Australia,97 runs,Australia,bat
+167,2024-05-17,New Zealand,India,The Oval,368,10,40.46623255250856,396,8,50.0,India,2 wickets,New Zealand,bat
+168,2024-04-08,West Indies,South Africa,SCG,217,10,47.25628688991257,304,6,50.0,South Africa,4 wickets,West Indies,bowl
+169,2025-05-21,Australia,England,Eden Gardens,235,9,50.0,201,10,43.626469068510346,Australia,34 runs,England,bowl
+170,2025-04-29,Afghanistan,New Zealand,Headingley,372,3,50.0,382,10,49.94957036526681,New Zealand,0 wickets,Afghanistan,bowl
+171,2025-06-08,Sri Lanka,Pakistan,Gabba,262,4,50.0,323,4,50.0,Pakistan,6 wickets,Pakistan,bowl
+172,2024-12-05,Afghanistan,Bangladesh,SCG,282,4,50.0,223,3,50.0,Afghanistan,59 runs,Bangladesh,bowl
+173,2024-09-18,West Indies,South Africa,Old Trafford,216,9,50.0,178,8,50.0,West Indies,38 runs,South Africa,bowl
+174,2025-05-19,Sri Lanka,South Africa,Wankhede,165,4,50.0,192,9,50.0,South Africa,1 wickets,Sri Lanka,bowl
+175,2023-08-15,Bangladesh,Australia,Gabba,335,6,50.0,198,8,50.0,Bangladesh,137 runs,Bangladesh,bowl
+176,2024-09-15,India,Sri Lanka,Lord's,356,4,50.0,312,8,50.0,India,44 runs,India,bowl
+177,2025-10-17,Bangladesh,Pakistan,Old Trafford,326,3,50.0,299,7,50.0,Bangladesh,27 runs,Bangladesh,bat
+178,2024-07-05,New Zealand,Sri Lanka,MCG,195,4,50.0,313,8,50.0,Sri Lanka,2 wickets,New Zealand,bowl
+179,2023-02-08,England,Bangladesh,Old Trafford,293,10,41.885309894197555,257,5,50.0,England,36 runs,England,bowl
+180,2023-05-13,Sri Lanka,Pakistan,Eden Gardens,312,7,50.0,350,7,50.0,Pakistan,3 wickets,Pakistan,bowl
+181,2025-01-15,New Zealand,Pakistan,Wankhede,282,9,50.0,220,7,50.0,New Zealand,62 runs,New Zealand,bat
+182,2024-02-17,Afghanistan,India,Wankhede,319,6,50.0,343,3,50.0,India,7 wickets,India,bat
+183,2023-05-28,West Indies,New Zealand,Wankhede,217,10,36.19953586608399,359,5,50.0,New Zealand,5 wickets,New Zealand,bowl
+184,2025-04-07,Sri Lanka,West Indies,Gabba,190,8,50.0,168,6,50.0,Sri Lanka,22 runs,West Indies,bat
+185,2024-10-03,Pakistan,New Zealand,SCG,319,6,50.0,169,8,50.0,Pakistan,150 runs,New Zealand,bowl
+186,2025-08-30,South Africa,New Zealand,MCG,242,4,50.0,226,9,50.0,South Africa,16 runs,South Africa,bat
+187,2023-06-29,Pakistan,Bangladesh,Eden Gardens,289,9,50.0,304,5,50.0,Bangladesh,5 wickets,Pakistan,bowl
+188,2023-10-15,England,Sri Lanka,Wankhede,304,8,50.0,261,5,50.0,England,43 runs,Sri Lanka,bat
+189,2023-01-17,Afghanistan,Australia,Headingley,192,4,50.0,249,9,50.0,Australia,1 wickets,Afghanistan,bowl
+190,2024-01-31,Sri Lanka,West Indies,MCG,242,5,50.0,158,3,50.0,Sri Lanka,84 runs,West Indies,bowl
+191,2022-12-19,Bangladesh,South Africa,Gabba,332,3,50.0,253,3,50.0,Bangladesh,79 runs,Bangladesh,bowl
+192,2025-01-18,Pakistan,England,Gabba,285,6,50.0,370,9,50.0,England,1 wickets,England,bat
+193,2023-11-11,Pakistan,Afghanistan,Newlands,236,9,50.0,269,5,50.0,Afghanistan,5 wickets,Pakistan,bowl
+194,2025-07-30,India,Sri Lanka,Eden Gardens,156,7,50.0,339,9,50.0,Sri Lanka,1 wickets,India,bowl
+195,2024-01-02,New Zealand,Afghanistan,Old Trafford,286,3,50.0,182,3,50.0,New Zealand,104 runs,New Zealand,bowl
+196,2024-02-13,Pakistan,Australia,The Oval,227,9,50.0,175,8,50.0,Pakistan,52 runs,Australia,bowl
+197,2024-03-05,England,New Zealand,Old Trafford,179,8,50.0,245,5,50.0,New Zealand,5 wickets,England,bowl
+198,2023-03-30,Australia,Bangladesh,Newlands,386,5,50.0,150,5,50.0,Australia,236 runs,Bangladesh,bowl
+199,2023-05-09,India,Afghanistan,Lord's,358,7,50.0,293,7,50.0,India,65 runs,Afghanistan,bowl
+200,2025-07-11,Pakistan,England,Gabba,399,7,50.0,365,9,50.0,Pakistan,34 runs,England,bat
+201,2023-08-31,Afghanistan,Pakistan,Wankhede,386,4,50.0,162,10,46.26418605469851,Afghanistan,224 runs,Afghanistan,bat
+202,2025-07-20,Pakistan,Afghanistan,The Oval,281,10,39.95008564294348,375,4,50.0,Afghanistan,6 wickets,Afghanistan,bat
+203,2023-05-18,India,Sri Lanka,MCG,158,4,50.0,270,8,50.0,Sri Lanka,2 wickets,Sri Lanka,bowl
+204,2022-11-19,Pakistan,West Indies,Newlands,241,8,50.0,217,10,38.47088330932839,Pakistan,24 runs,West Indies,bowl
+205,2024-05-14,New Zealand,India,Eden Gardens,394,9,50.0,259,4,50.0,New Zealand,135 runs,India,bat
+206,2024-10-05,Australia,England,The Oval,339,5,50.0,376,4,50.0,England,6 wickets,England,bat
+207,2023-11-11,Australia,India,Newlands,280,9,50.0,397,3,50.0,India,7 wickets,Australia,bat
+208,2023-10-05,South Africa,Australia,Old Trafford,270,4,50.0,338,4,50.0,Australia,6 wickets,South Africa,bowl
+209,2025-11-04,Australia,Afghanistan,Old Trafford,231,6,50.0,397,5,50.0,Afghanistan,5 wickets,Australia,bat
+210,2023-07-25,Afghanistan,Pakistan,MCG,343,9,50.0,216,4,50.0,Afghanistan,127 runs,Afghanistan,bat
+211,2025-03-17,Australia,Pakistan,Lord's,218,3,50.0,388,7,50.0,Pakistan,3 wickets,Pakistan,bat
+212,2024-01-08,England,New Zealand,SCG,233,4,50.0,224,7,50.0,England,9 runs,England,bat
+213,2023-07-28,New Zealand,India,SCG,173,5,50.0,194,5,50.0,India,5 wickets,India,bat
+214,2023-08-11,England,Sri Lanka,Wankhede,296,10,45.3208225156225,322,9,50.0,Sri Lanka,1 wickets,England,bat
+215,2024-05-14,Bangladesh,West Indies,Gabba,225,5,50.0,170,10,46.961554071493445,Bangladesh,55 runs,Bangladesh,bat
+216,2022-12-29,Bangladesh,England,Newlands,166,10,41.02685859536169,214,4,50.0,England,6 wickets,England,bat
+217,2024-03-29,Bangladesh,Australia,Eden Gardens,340,8,50.0,223,4,50.0,Bangladesh,117 runs,Bangladesh,bat
+218,2025-07-29,West Indies,India,SCG,253,4,50.0,272,8,50.0,India,2 wickets,India,bat
+219,2025-07-09,England,New Zealand,Lord's,343,7,50.0,238,10,47.978769496711706,England,105 runs,England,bowl
+220,2023-06-27,South Africa,Afghanistan,Headingley,308,8,50.0,173,3,50.0,South Africa,135 runs,South Africa,bat
+221,2023-02-09,New Zealand,Afghanistan,MCG,244,3,50.0,191,10,40.60123974226029,New Zealand,53 runs,New Zealand,bat
+222,2024-08-01,Sri Lanka,Australia,Eden Gardens,373,7,50.0,314,10,49.436558055839015,Sri Lanka,59 runs,Australia,bowl
+223,2025-10-21,Bangladesh,Afghanistan,Eden Gardens,225,3,50.0,379,9,50.0,Afghanistan,1 wickets,Afghanistan,bat
+224,2023-12-31,Australia,Bangladesh,Wankhede,290,4,50.0,324,4,50.0,Bangladesh,6 wickets,Bangladesh,bat
+225,2023-03-23,England,South Africa,Newlands,251,9,50.0,239,3,50.0,England,12 runs,England,bat
+226,2024-11-05,Pakistan,Afghanistan,Old Trafford,224,7,50.0,184,5,50.0,Pakistan,40 runs,Pakistan,bat
+227,2023-10-29,Bangladesh,West Indies,Lord's,204,10,47.02569879938812,205,6,50.0,West Indies,4 wickets,West Indies,bowl
+228,2025-02-03,South Africa,India,The Oval,383,8,50.0,269,5,50.0,South Africa,114 runs,India,bowl
+229,2023-08-21,West Indies,South Africa,Wankhede,197,10,41.1489225551935,268,5,50.0,South Africa,5 wickets,West Indies,bat
+230,2023-09-26,Pakistan,England,Old Trafford,214,9,50.0,355,5,50.0,England,5 wickets,England,bowl
+231,2025-10-18,New Zealand,Pakistan,The Oval,395,9,50.0,208,8,50.0,New Zealand,187 runs,Pakistan,bat
+232,2024-11-10,India,Afghanistan,Newlands,284,9,50.0,252,4,50.0,India,32 runs,Afghanistan,bowl
+233,2023-02-10,Sri Lanka,Australia,The Oval,242,9,50.0,152,6,50.0,Sri Lanka,90 runs,Sri Lanka,bat
+234,2024-05-03,India,South Africa,SCG,214,3,50.0,179,7,50.0,India,35 runs,India,bat
+235,2023-07-04,Bangladesh,South Africa,Gabba,217,8,50.0,194,9,50.0,Bangladesh,23 runs,South Africa,bowl
+236,2023-12-26,India,Bangladesh,Old Trafford,271,4,50.0,224,10,40.11548807466223,India,47 runs,Bangladesh,bowl
+237,2022-12-19,Afghanistan,West Indies,SCG,368,3,50.0,249,6,50.0,Afghanistan,119 runs,West Indies,bowl
+238,2025-06-12,New Zealand,Bangladesh,Lord's,225,8,50.0,163,3,50.0,New Zealand,62 runs,Bangladesh,bat
+239,2023-08-17,Bangladesh,Australia,Wankhede,346,4,50.0,334,8,50.0,Bangladesh,12 runs,Australia,bowl
+240,2023-04-22,West Indies,Pakistan,SCG,161,4,50.0,213,3,50.0,Pakistan,7 wickets,West Indies,bowl
+241,2023-02-14,New Zealand,England,Headingley,180,9,50.0,251,3,50.0,England,7 wickets,England,bat
+242,2024-07-22,West Indies,South Africa,Headingley,242,7,50.0,199,10,42.8220111920556,West Indies,43 runs,South Africa,bowl
+243,2024-10-05,Afghanistan,West Indies,Lord's,314,7,50.0,244,9,50.0,Afghanistan,70 runs,West Indies,bat
+244,2025-05-05,India,Pakistan,SCG,312,8,50.0,304,8,50.0,India,8 runs,India,bowl
+245,2025-05-11,West Indies,Sri Lanka,Newlands,317,9,50.0,197,8,50.0,West Indies,120 runs,Sri Lanka,bowl
+246,2023-11-22,Australia,India,Gabba,179,5,50.0,372,7,50.0,India,3 wickets,India,bowl
+247,2025-04-27,Bangladesh,South Africa,MCG,395,7,50.0,205,9,50.0,Bangladesh,190 runs,Bangladesh,bat
+248,2025-02-20,New Zealand,England,SCG,171,6,50.0,331,8,50.0,England,2 wickets,England,bowl
+249,2023-05-04,Sri Lanka,South Africa,Lord's,156,9,50.0,280,5,50.0,South Africa,5 wickets,Sri Lanka,bowl
+250,2024-11-20,England,India,MCG,270,3,50.0,232,7,50.0,England,38 runs,India,bowl
+251,2024-08-18,Sri Lanka,Australia,Newlands,166,8,50.0,288,8,50.0,Australia,2 wickets,Australia,bat
+252,2024-07-22,New Zealand,West Indies,The Oval,386,6,50.0,166,4,50.0,New Zealand,220 runs,West Indies,bowl
+253,2023-09-17,West Indies,South Africa,Wankhede,331,6,50.0,151,7,50.0,West Indies,180 runs,South Africa,bowl
+254,2025-10-01,England,Afghanistan,Eden Gardens,225,4,50.0,212,4,50.0,England,13 runs,Afghanistan,bowl
+255,2023-06-08,Bangladesh,New Zealand,The Oval,396,8,50.0,199,9,50.0,Bangladesh,197 runs,New Zealand,bowl
+256,2025-10-24,West Indies,England,Lord's,153,5,50.0,384,5,50.0,England,5 wickets,West Indies,bowl
+257,2024-05-17,South Africa,Sri Lanka,The Oval,181,6,50.0,222,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bowl
+258,2025-08-20,Sri Lanka,Afghanistan,SCG,181,4,50.0,336,9,50.0,Afghanistan,1 wickets,Afghanistan,bowl
+259,2025-05-27,New Zealand,Pakistan,Gabba,275,5,50.0,205,10,40.19675823375288,New Zealand,70 runs,Pakistan,bat
+260,2025-10-14,Sri Lanka,England,MCG,375,6,50.0,294,10,44.3804511161064,Sri Lanka,81 runs,Sri Lanka,bowl
+261,2023-12-22,Afghanistan,New Zealand,Lord's,253,6,50.0,311,9,50.0,New Zealand,1 wickets,Afghanistan,bowl
+262,2025-04-09,England,Sri Lanka,MCG,309,5,50.0,355,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bat
+263,2023-09-17,India,South Africa,Lord's,241,7,50.0,251,10,39.74045586126702,South Africa,0 wickets,South Africa,bowl
+264,2023-06-04,South Africa,New Zealand,Eden Gardens,240,6,50.0,381,9,50.0,New Zealand,1 wickets,South Africa,bat
+265,2024-10-02,Afghanistan,West Indies,Lord's,268,9,50.0,225,10,49.67632625407505,Afghanistan,43 runs,West Indies,bat
+266,2024-07-23,New Zealand,England,Wankhede,178,9,50.0,255,8,50.0,England,2 wickets,New Zealand,bowl
+267,2024-05-18,Afghanistan,England,SCG,334,8,50.0,254,6,50.0,Afghanistan,80 runs,England,bat
+268,2024-08-08,West Indies,Australia,SCG,311,3,50.0,362,4,50.0,Australia,6 wickets,West Indies,bat
+269,2023-12-24,Pakistan,South Africa,Lord's,362,9,50.0,372,6,50.0,South Africa,4 wickets,Pakistan,bowl
+270,2023-08-09,India,Sri Lanka,Old Trafford,341,7,50.0,258,3,50.0,India,83 runs,Sri Lanka,bowl
+271,2022-12-23,Afghanistan,Sri Lanka,Newlands,364,3,50.0,213,5,50.0,Afghanistan,151 runs,Afghanistan,bat
+272,2025-11-02,South Africa,Pakistan,Wankhede,280,5,50.0,243,6,50.0,South Africa,37 runs,South Africa,bowl
+273,2023-07-28,New Zealand,England,The Oval,255,5,50.0,154,10,42.37416879213389,New Zealand,101 runs,New Zealand,bowl
+274,2025-01-06,England,South Africa,MCG,378,9,50.0,378,5,50.0,Tie,Tie,England,bowl
+275,2024-12-10,Australia,Afghanistan,Gabba,214,4,50.0,154,6,50.0,Australia,60 runs,Australia,bat
+276,2024-10-05,Sri Lanka,New Zealand,Newlands,269,4,50.0,196,9,50.0,Sri Lanka,73 runs,New Zealand,bowl
+277,2025-06-27,Australia,England,Lord's,248,6,50.0,158,5,50.0,Australia,90 runs,England,bat
+278,2025-08-21,Australia,Afghanistan,Old Trafford,197,5,50.0,388,5,50.0,Afghanistan,5 wickets,Afghanistan,bowl
+279,2022-12-15,Afghanistan,Australia,Wankhede,372,3,50.0,376,9,50.0,Australia,1 wickets,Australia,bat
+280,2024-11-28,Pakistan,West Indies,The Oval,183,3,50.0,224,4,50.0,West Indies,6 wickets,West Indies,bat
+281,2023-11-02,Bangladesh,South Africa,Gabba,297,3,50.0,285,6,50.0,Bangladesh,12 runs,South Africa,bat
+282,2024-09-09,England,South Africa,Old Trafford,284,9,50.0,193,7,50.0,England,91 runs,South Africa,bowl
+283,2023-02-06,New Zealand,India,Old Trafford,267,4,50.0,264,4,50.0,New Zealand,3 runs,New Zealand,bat
+284,2023-08-03,West Indies,Pakistan,Newlands,394,9,50.0,388,4,50.0,West Indies,6 runs,West Indies,bowl
+285,2023-12-26,Australia,England,Headingley,388,3,50.0,366,6,50.0,Australia,22 runs,Australia,bat
+286,2023-08-26,Afghanistan,India,MCG,358,4,50.0,279,8,50.0,Afghanistan,79 runs,India,bowl
+287,2025-06-27,India,Pakistan,Lord's,328,6,50.0,223,9,50.0,India,105 runs,India,bat
+288,2024-08-13,India,Australia,The Oval,203,7,50.0,363,7,50.0,Australia,3 wickets,Australia,bowl
+289,2024-08-23,England,New Zealand,Lord's,197,8,50.0,391,6,50.0,New Zealand,4 wickets,New Zealand,bat
+290,2024-01-02,Pakistan,India,Wankhede,255,7,50.0,240,5,50.0,Pakistan,15 runs,India,bat
+291,2025-10-25,West Indies,New Zealand,Gabba,372,6,50.0,279,7,50.0,West Indies,93 runs,West Indies,bowl
+292,2025-06-06,England,Sri Lanka,Gabba,389,6,50.0,380,9,50.0,England,9 runs,Sri Lanka,bowl
+293,2024-03-22,India,England,Wankhede,222,3,50.0,325,9,50.0,England,1 wickets,India,bowl
+294,2024-05-02,Bangladesh,Sri Lanka,Old Trafford,152,3,50.0,323,4,50.0,Sri Lanka,6 wickets,Sri Lanka,bat
+295,2025-06-04,New Zealand,Afghanistan,Eden Gardens,244,6,50.0,356,9,50.0,Afghanistan,1 wickets,New Zealand,bowl
+296,2025-03-14,Australia,South Africa,Gabba,335,6,50.0,216,6,50.0,Australia,119 runs,South Africa,bat
+297,2023-01-09,India,Afghanistan,Gabba,338,4,50.0,238,4,50.0,India,100 runs,Afghanistan,bowl
+298,2025-02-05,West Indies,New Zealand,Wankhede,222,5,50.0,362,4,50.0,New Zealand,6 wickets,New Zealand,bowl
+299,2022-11-19,Afghanistan,West Indies,Gabba,204,3,50.0,258,9,50.0,West Indies,1 wickets,Afghanistan,bat
+300,2025-03-16,England,Afghanistan,Wankhede,249,3,50.0,322,8,50.0,Afghanistan,2 wickets,England,bat
+301,2023-11-01,Sri Lanka,Bangladesh,Eden Gardens,361,4,50.0,265,8,50.0,Sri Lanka,96 runs,Sri Lanka,bowl
+302,2025-10-18,Bangladesh,South Africa,SCG,301,6,50.0,311,8,50.0,South Africa,2 wickets,Bangladesh,bat
+303,2024-11-14,Pakistan,Afghanistan,Lord's,224,4,50.0,261,4,50.0,Afghanistan,6 wickets,Afghanistan,bowl
+304,2023-04-15,Afghanistan,Sri Lanka,MCG,306,10,49.107713145437586,348,8,50.0,Sri Lanka,2 wickets,Afghanistan,bowl
+305,2024-03-02,Afghanistan,England,SCG,222,8,50.0,316,4,50.0,England,6 wickets,Afghanistan,bat
+306,2023-10-26,Afghanistan,Sri Lanka,Headingley,207,6,50.0,373,4,50.0,Sri Lanka,6 wickets,Afghanistan,bowl
+307,2025-11-10,New Zealand,Australia,The Oval,393,5,50.0,370,9,50.0,New Zealand,23 runs,Australia,bowl
+308,2023-11-28,West Indies,South Africa,The Oval,184,6,50.0,151,7,50.0,West Indies,33 runs,West Indies,bowl
+309,2023-08-11,Afghanistan,England,SCG,225,4,50.0,392,7,50.0,England,3 wickets,Afghanistan,bowl
+310,2023-12-30,India,Australia,SCG,316,7,50.0,327,9,50.0,Australia,1 wickets,Australia,bat
+311,2025-11-06,Afghanistan,South Africa,Newlands,182,6,50.0,371,3,50.0,South Africa,7 wickets,South Africa,bat
+312,2023-12-28,Australia,West Indies,Gabba,384,8,50.0,299,10,40.96918231547348,Australia,85 runs,Australia,bat
+313,2024-01-27,Sri Lanka,Australia,Wankhede,173,10,43.021106297656814,173,10,36.8007702591394,Tie,Tie,Australia,bat
+314,2025-03-05,Australia,New Zealand,Wankhede,383,5,50.0,309,5,50.0,Australia,74 runs,New Zealand,bowl
+315,2023-09-24,England,West Indies,The Oval,305,6,50.0,384,9,50.0,West Indies,1 wickets,West Indies,bat
+316,2023-09-15,New Zealand,Australia,MCG,378,8,50.0,374,5,50.0,New Zealand,4 runs,New Zealand,bat
+317,2022-12-19,Australia,South Africa,Newlands,201,4,50.0,360,4,50.0,South Africa,6 wickets,South Africa,bat
+318,2023-08-19,Sri Lanka,Bangladesh,Headingley,191,6,50.0,357,10,39.55496588707255,Bangladesh,0 wickets,Sri Lanka,bat
+319,2025-08-24,South Africa,Australia,Wankhede,277,10,36.334559041293396,347,7,50.0,Australia,3 wickets,South Africa,bat
+320,2023-02-17,England,Sri Lanka,Lord's,251,5,50.0,374,8,50.0,Sri Lanka,2 wickets,Sri Lanka,bat
+321,2024-04-18,India,Sri Lanka,Newlands,227,8,50.0,376,6,50.0,Sri Lanka,4 wickets,India,bowl
+322,2024-03-28,South Africa,Pakistan,Old Trafford,364,6,50.0,199,9,50.0,South Africa,165 runs,Pakistan,bowl
+323,2024-04-28,Australia,India,Lord's,160,3,50.0,388,4,50.0,India,6 wickets,India,bat
+324,2023-10-16,England,Pakistan,Gabba,396,3,50.0,348,9,50.0,England,48 runs,Pakistan,bat
+325,2025-10-10,Pakistan,West Indies,SCG,341,10,48.94135747761135,370,4,50.0,West Indies,6 wickets,West Indies,bat
+326,2023-02-10,Sri Lanka,Pakistan,Lord's,278,5,50.0,193,3,50.0,Sri Lanka,85 runs,Pakistan,bowl
+327,2025-02-21,Afghanistan,Australia,Wankhede,240,9,50.0,364,8,50.0,Australia,2 wickets,Australia,bat
+328,2025-07-20,India,Pakistan,Wankhede,238,3,50.0,246,6,50.0,Pakistan,4 wickets,Pakistan,bowl
+329,2023-03-28,West Indies,Bangladesh,Eden Gardens,309,9,50.0,397,3,50.0,Bangladesh,7 wickets,West Indies,bowl
+330,2024-11-21,New Zealand,South Africa,MCG,368,4,50.0,342,4,50.0,New Zealand,26 runs,New Zealand,bowl
+331,2025-03-23,South Africa,Bangladesh,Newlands,347,9,50.0,245,7,50.0,South Africa,102 runs,Bangladesh,bowl
+332,2024-10-29,Australia,West Indies,Gabba,150,5,50.0,341,6,50.0,West Indies,4 wickets,Australia,bat
+333,2025-03-18,New Zealand,England,Eden Gardens,334,10,41.9055057165867,252,4,50.0,New Zealand,82 runs,England,bowl
+334,2023-08-15,India,New Zealand,MCG,321,3,50.0,190,6,50.0,India,131 runs,India,bat
+335,2025-02-16,Bangladesh,Australia,MCG,161,5,50.0,204,5,50.0,Australia,5 wickets,Australia,bat
+336,2024-07-22,New Zealand,Bangladesh,Lord's,215,3,50.0,275,9,50.0,Bangladesh,1 wickets,New Zealand,bowl
+337,2025-07-10,Afghanistan,Australia,Lord's,380,4,50.0,297,8,50.0,Afghanistan,83 runs,Australia,bowl
+338,2023-01-01,Pakistan,New Zealand,MCG,396,4,50.0,396,4,50.0,Tie,Tie,New Zealand,bowl
+339,2023-01-30,West Indies,South Africa,Gabba,222,6,50.0,255,8,50.0,South Africa,2 wickets,South Africa,bat
+340,2023-12-16,Bangladesh,India,Lord's,289,8,50.0,168,9,50.0,Bangladesh,121 runs,India,bat
+341,2025-03-22,Australia,England,Wankhede,397,8,50.0,327,5,50.0,Australia,70 runs,Australia,bat
+342,2024-09-27,Australia,Afghanistan,Lord's,222,3,50.0,386,8,50.0,Afghanistan,2 wickets,Afghanistan,bowl
+343,2023-11-29,Bangladesh,West Indies,SCG,222,5,50.0,339,5,50.0,West Indies,5 wickets,West Indies,bowl
+344,2024-11-05,New Zealand,England,Newlands,313,8,50.0,241,10,49.625697000460036,New Zealand,72 runs,New Zealand,bat
+345,2024-06-05,South Africa,Sri Lanka,Wankhede,253,3,50.0,182,10,47.099763145119525,South Africa,71 runs,South Africa,bat
+346,2024-02-17,England,Pakistan,Old Trafford,325,9,50.0,339,4,50.0,Pakistan,6 wickets,Pakistan,bowl
+347,2023-03-18,Australia,India,MCG,299,8,50.0,284,3,50.0,Australia,15 runs,Australia,bat
+348,2023-04-12,West Indies,India,MCG,273,3,50.0,376,3,50.0,India,7 wickets,West Indies,bat
+349,2025-09-16,England,South Africa,Eden Gardens,273,4,50.0,215,8,50.0,England,58 runs,South Africa,bowl
+350,2023-04-03,West Indies,England,Old Trafford,197,10,38.86215901399248,358,3,50.0,England,7 wickets,West Indies,bowl
+351,2024-12-27,Pakistan,Sri Lanka,MCG,274,3,50.0,217,8,50.0,Pakistan,57 runs,Pakistan,bowl
+352,2024-12-15,New Zealand,South Africa,Old Trafford,203,5,50.0,259,10,38.170583962735066,South Africa,0 wickets,New Zealand,bowl
+353,2023-07-17,New Zealand,India,Gabba,283,4,50.0,183,8,50.0,New Zealand,100 runs,India,bat
+354,2024-07-15,Bangladesh,South Africa,Old Trafford,194,6,50.0,217,5,50.0,South Africa,5 wickets,Bangladesh,bat
+355,2023-09-20,Pakistan,England,Eden Gardens,154,3,50.0,349,10,35.49496748141408,England,0 wickets,England,bowl
+356,2023-02-20,Afghanistan,Australia,The Oval,312,4,50.0,215,10,43.892309278498665,Afghanistan,97 runs,Afghanistan,bat
+357,2024-09-12,Bangladesh,Australia,Old Trafford,323,3,50.0,305,4,50.0,Bangladesh,18 runs,Australia,bowl
+358,2024-07-04,Australia,Afghanistan,Eden Gardens,183,9,50.0,254,9,50.0,Afghanistan,1 wickets,Australia,bowl
+359,2025-05-12,England,New Zealand,MCG,150,5,50.0,282,10,43.1667125872371,New Zealand,0 wickets,England,bat
+360,2024-11-29,Afghanistan,New Zealand,SCG,368,10,42.746380562661344,396,5,50.0,New Zealand,5 wickets,Afghanistan,bat
+361,2023-03-25,West Indies,Australia,SCG,349,3,50.0,307,4,50.0,West Indies,42 runs,Australia,bat
+362,2023-11-27,West Indies,Australia,Newlands,209,3,50.0,164,9,50.0,West Indies,45 runs,West Indies,bowl
+363,2024-10-30,Bangladesh,India,Gabba,247,7,50.0,394,10,49.55093630912655,India,0 wickets,India,bat
+364,2025-02-18,Australia,West Indies,MCG,394,3,50.0,297,9,50.0,Australia,97 runs,Australia,bowl
+365,2024-10-28,England,India,The Oval,360,10,42.27516081735861,184,7,50.0,England,176 runs,India,bowl
+366,2023-02-02,Afghanistan,West Indies,Old Trafford,319,3,50.0,295,9,50.0,Afghanistan,24 runs,Afghanistan,bat
+367,2023-11-14,India,Bangladesh,Old Trafford,341,10,46.7756603989398,195,4,50.0,India,146 runs,Bangladesh,bat
+368,2023-01-23,South Africa,India,The Oval,341,6,50.0,336,8,50.0,South Africa,5 runs,India,bat
+369,2023-11-26,England,Pakistan,Gabba,323,5,50.0,276,6,50.0,England,47 runs,England,bowl
+370,2023-01-22,Australia,England,Lord's,318,3,50.0,317,5,50.0,Australia,1 runs,England,bowl
+371,2025-06-27,India,West Indies,Newlands,228,9,50.0,210,3,50.0,India,18 runs,India,bowl
+372,2025-06-13,West Indies,Sri Lanka,SCG,191,5,50.0,298,10,41.771589759149116,Sri Lanka,0 wickets,West Indies,bat
+373,2024-07-11,India,Bangladesh,Eden Gardens,379,9,50.0,290,10,49.10393124022639,India,89 runs,India,bat
+374,2022-12-16,Bangladesh,Australia,Lord's,317,4,50.0,331,4,50.0,Australia,6 wickets,Bangladesh,bowl
+375,2023-07-16,West Indies,Australia,Eden Gardens,386,6,50.0,352,4,50.0,West Indies,34 runs,Australia,bowl
+376,2024-05-24,Australia,New Zealand,Newlands,348,8,50.0,260,7,50.0,Australia,88 runs,Australia,bat
+377,2025-04-22,Australia,South Africa,Eden Gardens,211,7,50.0,197,10,47.47217609105938,Australia,14 runs,Australia,bat
+378,2022-12-09,South Africa,Australia,SCG,250,3,50.0,239,6,50.0,South Africa,11 runs,South Africa,bat
+379,2024-10-02,Bangladesh,South Africa,Old Trafford,271,3,50.0,305,10,43.847293180804925,South Africa,0 wickets,South Africa,bat
+380,2024-12-30,Sri Lanka,Australia,Headingley,221,6,50.0,224,10,46.65303499224987,Australia,0 wickets,Sri Lanka,bowl
+381,2023-06-26,New Zealand,Australia,Wankhede,301,9,50.0,178,4,50.0,New Zealand,123 runs,Australia,bowl
+382,2025-03-01,South Africa,Bangladesh,The Oval,164,4,50.0,183,5,50.0,Bangladesh,5 wickets,South Africa,bowl
+383,2025-01-04,South Africa,Sri Lanka,Wankhede,327,10,37.863601555471746,325,9,50.0,South Africa,2 runs,Sri Lanka,bowl
+384,2025-10-30,England,Sri Lanka,Gabba,381,10,42.071506489534855,324,8,50.0,England,57 runs,England,bat
+385,2024-07-19,Australia,England,Headingley,172,4,50.0,329,3,50.0,England,7 wickets,Australia,bat
+386,2024-02-06,England,Sri Lanka,Eden Gardens,216,8,50.0,208,8,50.0,England,8 runs,England,bowl
+387,2024-06-26,England,Afghanistan,SCG,400,9,50.0,308,10,45.14573752239511,England,92 runs,England,bowl
+388,2024-04-25,Afghanistan,New Zealand,Headingley,348,6,50.0,376,3,50.0,New Zealand,7 wickets,New Zealand,bowl
+389,2025-06-20,New Zealand,West Indies,Headingley,198,5,50.0,314,7,50.0,West Indies,3 wickets,West Indies,bowl
+390,2025-09-07,Bangladesh,Afghanistan,SCG,157,10,41.78406945349549,189,8,50.0,Afghanistan,2 wickets,Afghanistan,bat
+391,2023-07-29,Afghanistan,Sri Lanka,Gabba,194,8,50.0,344,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bat
+392,2023-01-30,New Zealand,West Indies,Wankhede,398,3,50.0,348,9,50.0,New Zealand,50 runs,West Indies,bat
+393,2024-02-14,South Africa,England,Lord's,156,8,50.0,234,3,50.0,England,7 wickets,South Africa,bat
+394,2024-08-24,India,Pakistan,The Oval,305,8,50.0,199,8,50.0,India,106 runs,Pakistan,bat
+395,2024-07-12,India,South Africa,SCG,390,4,50.0,400,8,50.0,South Africa,2 wickets,South Africa,bowl
+396,2022-12-03,Sri Lanka,Pakistan,Old Trafford,180,6,50.0,231,7,50.0,Pakistan,3 wickets,Sri Lanka,bat
+397,2023-10-15,Bangladesh,Sri Lanka,Gabba,388,3,50.0,200,5,50.0,Bangladesh,188 runs,Sri Lanka,bowl
+398,2025-07-19,Australia,England,Newlands,255,7,50.0,152,7,50.0,Australia,103 runs,England,bowl
+399,2024-05-13,West Indies,Australia,MCG,365,8,50.0,385,7,50.0,Australia,3 wickets,Australia,bat
+400,2023-10-09,Sri Lanka,New Zealand,Newlands,357,8,50.0,171,4,50.0,Sri Lanka,186 runs,Sri Lanka,bowl
+401,2023-09-25,South Africa,Sri Lanka,The Oval,352,9,50.0,189,10,44.11763701992501,South Africa,163 runs,South Africa,bowl
+402,2025-09-10,West Indies,Afghanistan,Gabba,205,7,50.0,394,6,50.0,Afghanistan,4 wickets,West Indies,bowl
+403,2023-10-11,Sri Lanka,Bangladesh,The Oval,357,4,50.0,176,5,50.0,Sri Lanka,181 runs,Bangladesh,bowl
+404,2023-04-07,England,India,Headingley,300,6,50.0,253,7,50.0,England,47 runs,India,bowl
+405,2023-08-01,West Indies,India,Old Trafford,161,6,50.0,299,9,50.0,India,1 wickets,India,bowl
+406,2025-09-21,India,Bangladesh,Eden Gardens,348,10,37.33192881778638,376,4,50.0,Bangladesh,6 wickets,India,bowl
+407,2025-04-03,New Zealand,India,Eden Gardens,227,6,50.0,195,3,50.0,New Zealand,32 runs,New Zealand,bat
+408,2024-01-09,Sri Lanka,Pakistan,Headingley,293,8,50.0,190,5,50.0,Sri Lanka,103 runs,Sri Lanka,bowl
+409,2024-05-05,Sri Lanka,Afghanistan,Lord's,267,9,50.0,355,4,50.0,Afghanistan,6 wickets,Sri Lanka,bowl
+410,2024-12-10,Pakistan,Australia,Eden Gardens,366,10,41.092896838587706,167,3,50.0,Pakistan,199 runs,Australia,bat
+411,2024-05-10,New Zealand,India,The Oval,243,7,50.0,359,10,42.328895557307284,India,0 wickets,India,bowl
+412,2024-05-23,Australia,India,Headingley,392,6,50.0,165,7,50.0,Australia,227 runs,Australia,bat
+413,2024-02-03,West Indies,Pakistan,Gabba,152,3,50.0,233,8,50.0,Pakistan,2 wickets,Pakistan,bowl
+414,2023-08-14,Pakistan,Afghanistan,Lord's,212,7,50.0,328,6,50.0,Afghanistan,4 wickets,Pakistan,bat
+415,2024-04-24,Pakistan,Afghanistan,Headingley,237,5,50.0,374,10,43.940597907925024,Afghanistan,0 wickets,Afghanistan,bowl
+416,2024-07-24,Pakistan,South Africa,SCG,395,6,50.0,287,4,50.0,Pakistan,108 runs,Pakistan,bat
+417,2024-06-06,India,New Zealand,Eden Gardens,292,6,50.0,212,10,43.48524440579513,India,80 runs,New Zealand,bat
+418,2025-06-13,Australia,Afghanistan,MCG,169,3,50.0,315,5,50.0,Afghanistan,5 wickets,Afghanistan,bowl
+419,2025-06-20,South Africa,Afghanistan,Eden Gardens,298,6,50.0,329,7,50.0,Afghanistan,3 wickets,South Africa,bowl
+420,2025-10-30,England,Pakistan,Gabba,216,4,50.0,272,4,50.0,Pakistan,6 wickets,England,bat
+421,2025-09-11,Australia,New Zealand,Newlands,249,6,50.0,393,4,50.0,New Zealand,6 wickets,New Zealand,bowl
+422,2024-03-05,New Zealand,Bangladesh,The Oval,259,7,50.0,345,7,50.0,Bangladesh,3 wickets,Bangladesh,bat
+423,2024-11-12,Afghanistan,Sri Lanka,Gabba,291,7,50.0,333,3,50.0,Sri Lanka,7 wickets,Afghanistan,bat
+424,2024-12-20,Pakistan,England,Newlands,186,6,50.0,327,5,50.0,England,5 wickets,Pakistan,bat
+425,2024-12-22,Afghanistan,Bangladesh,MCG,212,9,50.0,177,4,50.0,Afghanistan,35 runs,Afghanistan,bowl
+426,2023-02-23,Pakistan,New Zealand,SCG,390,8,50.0,189,10,49.47102198408391,Pakistan,201 runs,New Zealand,bat
+427,2023-01-14,England,Bangladesh,MCG,158,10,44.489009462552474,336,8,50.0,Bangladesh,2 wickets,Bangladesh,bat
+428,2025-08-13,India,England,MCG,362,5,50.0,244,3,50.0,India,118 runs,India,bat
+429,2024-10-17,New Zealand,England,Wankhede,353,6,50.0,174,10,46.35931826802222,New Zealand,179 runs,New Zealand,bowl
+430,2023-07-18,Bangladesh,Sri Lanka,Headingley,198,3,50.0,150,8,50.0,Bangladesh,48 runs,Bangladesh,bat
+431,2023-12-12,Afghanistan,South Africa,MCG,245,7,50.0,244,10,46.01308012019851,Afghanistan,1 runs,Afghanistan,bowl
+432,2025-01-16,Pakistan,England,Old Trafford,342,8,50.0,260,3,50.0,Pakistan,82 runs,Pakistan,bat
+433,2025-10-28,Bangladesh,Pakistan,Eden Gardens,184,3,50.0,279,5,50.0,Pakistan,5 wickets,Bangladesh,bowl
+434,2024-06-09,Pakistan,West Indies,Headingley,321,9,50.0,373,8,50.0,West Indies,2 wickets,West Indies,bat
+435,2023-07-05,Pakistan,South Africa,Wankhede,176,3,50.0,160,7,50.0,Pakistan,16 runs,South Africa,bat
+436,2025-02-01,West Indies,Afghanistan,Headingley,338,4,50.0,253,4,50.0,West Indies,85 runs,Afghanistan,bat
+437,2024-12-10,India,Pakistan,SCG,251,9,50.0,285,8,50.0,Pakistan,2 wickets,Pakistan,bat
+438,2024-02-06,New Zealand,Sri Lanka,Newlands,262,7,50.0,217,7,50.0,New Zealand,45 runs,New Zealand,bowl
+439,2024-12-07,Pakistan,India,Eden Gardens,255,6,50.0,255,7,50.0,Tie,Tie,Pakistan,bowl
+440,2022-12-23,India,Sri Lanka,The Oval,341,10,49.086918474699466,289,5,50.0,India,52 runs,Sri Lanka,bowl
+441,2022-11-18,South Africa,Australia,Newlands,354,3,50.0,261,6,50.0,South Africa,93 runs,South Africa,bat
+442,2022-11-28,Pakistan,New Zealand,Wankhede,332,8,50.0,241,6,50.0,Pakistan,91 runs,New Zealand,bat
+443,2024-05-14,Sri Lanka,Pakistan,Newlands,320,4,50.0,329,10,44.696152870668634,Pakistan,0 wickets,Pakistan,bat
+444,2025-05-27,West Indies,Pakistan,Headingley,184,10,49.687470518141666,308,6,50.0,Pakistan,4 wickets,West Indies,bowl
+445,2022-12-11,India,Pakistan,MCG,160,5,50.0,203,9,50.0,Pakistan,1 wickets,Pakistan,bowl
+446,2023-08-27,Sri Lanka,Pakistan,Old Trafford,195,7,50.0,335,7,50.0,Pakistan,3 wickets,Sri Lanka,bowl
+447,2024-10-17,Sri Lanka,Pakistan,SCG,159,3,50.0,166,3,50.0,Pakistan,7 wickets,Sri Lanka,bat
+448,2024-11-13,Afghanistan,New Zealand,Old Trafford,204,10,47.63525689544574,400,9,50.0,New Zealand,1 wickets,New Zealand,bowl
+449,2024-05-23,India,West Indies,SCG,336,10,43.37941955356841,223,7,50.0,India,113 runs,West Indies,bat
+450,2023-03-18,New Zealand,West Indies,SCG,358,3,50.0,345,5,50.0,New Zealand,13 runs,West Indies,bat
+451,2025-11-14,India,Pakistan,Eden Gardens,217,10,36.70213273926372,199,7,50.0,India,18 runs,India,bat
+452,2025-10-14,Pakistan,India,Old Trafford,176,3,50.0,390,6,50.0,India,4 wickets,Pakistan,bowl
+453,2024-06-10,Pakistan,Australia,Old Trafford,213,5,50.0,151,3,50.0,Pakistan,62 runs,Pakistan,bowl
+454,2025-10-02,West Indies,Australia,Newlands,238,8,50.0,174,5,50.0,West Indies,64 runs,Australia,bat
+455,2025-09-23,India,Pakistan,SCG,350,6,50.0,204,5,50.0,India,146 runs,India,bowl
+456,2024-08-28,New Zealand,Australia,MCG,269,3,50.0,338,5,50.0,Australia,5 wickets,Australia,bowl
+457,2023-08-30,New Zealand,Sri Lanka,Gabba,156,9,50.0,290,5,50.0,Sri Lanka,5 wickets,New Zealand,bowl
+458,2025-10-04,India,Pakistan,Eden Gardens,201,10,46.898263655113965,303,4,50.0,Pakistan,6 wickets,Pakistan,bat
+459,2024-11-27,India,Sri Lanka,Wankhede,238,9,50.0,213,10,36.0808511327313,India,25 runs,India,bat
+460,2023-11-24,Sri Lanka,England,Headingley,273,5,50.0,186,7,50.0,Sri Lanka,87 runs,Sri Lanka,bowl
+461,2023-07-15,Sri Lanka,Afghanistan,Old Trafford,253,7,50.0,275,8,50.0,Afghanistan,2 wickets,Afghanistan,bowl
+462,2025-01-29,West Indies,Pakistan,Wankhede,318,10,40.83859659780689,328,3,50.0,Pakistan,7 wickets,Pakistan,bat
+463,2024-08-21,Australia,Afghanistan,Headingley,400,8,50.0,195,7,50.0,Australia,205 runs,Australia,bowl
+464,2023-11-09,Sri Lanka,Afghanistan,Lord's,247,5,50.0,233,3,50.0,Sri Lanka,14 runs,Sri Lanka,bat
+465,2024-01-30,England,India,Lord's,287,8,50.0,213,7,50.0,England,74 runs,England,bat
+466,2025-02-25,India,New Zealand,MCG,268,9,50.0,351,8,50.0,New Zealand,2 wickets,New Zealand,bowl
+467,2024-07-04,West Indies,England,SCG,156,10,39.00179492550508,236,6,50.0,England,4 wickets,West Indies,bowl
+468,2025-01-24,England,Bangladesh,The Oval,264,7,50.0,211,5,50.0,England,53 runs,Bangladesh,bowl
+469,2022-11-28,England,Australia,Wankhede,173,9,50.0,218,7,50.0,Australia,3 wickets,England,bowl
+470,2024-09-15,Bangladesh,Afghanistan,MCG,327,5,50.0,218,10,46.93547052855564,Bangladesh,109 runs,Bangladesh,bat
+471,2024-02-27,South Africa,Pakistan,Eden Gardens,351,7,50.0,374,5,50.0,Pakistan,5 wickets,South Africa,bowl
+472,2025-02-05,Afghanistan,Australia,Eden Gardens,254,5,50.0,242,3,50.0,Afghanistan,12 runs,Australia,bowl
+473,2023-04-19,England,Bangladesh,MCG,226,9,50.0,189,8,50.0,England,37 runs,England,bat
+474,2023-10-12,India,Afghanistan,SCG,385,4,50.0,398,10,44.0177055300436,Afghanistan,0 wickets,Afghanistan,bowl
+475,2022-11-18,Afghanistan,Bangladesh,The Oval,292,6,50.0,170,3,50.0,Afghanistan,122 runs,Bangladesh,bat
+476,2025-04-05,West Indies,England,Headingley,371,8,50.0,189,6,50.0,West Indies,182 runs,West Indies,bat
+477,2025-05-13,West Indies,South Africa,Old Trafford,328,7,50.0,232,10,44.099226834553285,West Indies,96 runs,South Africa,bowl
+478,2024-04-09,India,Pakistan,Gabba,290,9,50.0,226,7,50.0,India,64 runs,India,bat
+479,2023-12-19,India,Afghanistan,Lord's,396,9,50.0,369,6,50.0,India,27 runs,India,bat
+480,2025-01-19,England,Bangladesh,SCG,198,3,50.0,223,10,37.46394066384271,Bangladesh,0 wickets,England,bowl
+481,2023-08-01,South Africa,New Zealand,Gabba,378,10,37.83201684727844,207,6,50.0,South Africa,171 runs,New Zealand,bat
+482,2023-06-17,West Indies,Bangladesh,The Oval,374,6,50.0,339,7,50.0,West Indies,35 runs,Bangladesh,bat
+483,2022-11-19,Afghanistan,England,Old Trafford,239,10,36.002742927868944,243,6,50.0,England,4 wickets,England,bat
+484,2024-07-10,West Indies,New Zealand,Headingley,178,4,50.0,199,9,50.0,New Zealand,1 wickets,New Zealand,bat
+485,2025-09-06,New Zealand,India,Newlands,204,6,50.0,324,8,50.0,India,2 wickets,India,bat
+486,2023-05-25,Sri Lanka,England,Gabba,191,4,50.0,289,4,50.0,England,6 wickets,England,bowl
+487,2025-08-27,West Indies,Afghanistan,Gabba,393,6,50.0,329,6,50.0,West Indies,64 runs,Afghanistan,bowl
+488,2024-07-18,New Zealand,West Indies,Old Trafford,236,4,50.0,381,7,50.0,West Indies,3 wickets,New Zealand,bat
+489,2024-04-03,Sri Lanka,Pakistan,Headingley,169,7,50.0,228,10,45.36276271427912,Pakistan,0 wickets,Pakistan,bat
+490,2025-01-16,Sri Lanka,New Zealand,Wankhede,338,10,44.612476841114834,294,6,50.0,Sri Lanka,44 runs,Sri Lanka,bowl
+491,2025-03-06,Australia,India,Eden Gardens,157,5,50.0,300,4,50.0,India,6 wickets,India,bowl
+492,2023-08-10,Australia,Pakistan,Wankhede,275,9,50.0,262,9,50.0,Australia,13 runs,Australia,bowl
+493,2024-09-04,India,Bangladesh,SCG,225,3,50.0,355,7,50.0,Bangladesh,3 wickets,Bangladesh,bat
+494,2023-02-22,South Africa,Afghanistan,Headingley,168,8,50.0,348,4,50.0,Afghanistan,6 wickets,South Africa,bowl
+495,2023-03-21,Pakistan,England,Old Trafford,321,4,50.0,199,9,50.0,Pakistan,122 runs,Pakistan,bowl
+496,2025-10-10,England,Afghanistan,Eden Gardens,254,7,50.0,222,10,38.36872220951327,England,32 runs,England,bowl
+497,2024-05-31,India,Pakistan,Gabba,227,10,41.173350890419286,365,7,50.0,Pakistan,3 wickets,India,bat
+498,2023-11-02,New Zealand,Afghanistan,Headingley,283,5,50.0,344,6,50.0,Afghanistan,4 wickets,New Zealand,bat
+499,2024-01-21,New Zealand,Pakistan,The Oval,349,10,40.55903439516393,394,8,50.0,Pakistan,2 wickets,Pakistan,bat
+500,2023-04-28,Bangladesh,India,Headingley,223,6,50.0,314,8,50.0,India,2 wickets,Bangladesh,bat
+501,2024-06-29,India,Bangladesh,Gabba,170,3,50.0,183,4,50.0,Bangladesh,6 wickets,India,bowl
+502,2023-09-15,England,Pakistan,Gabba,256,3,50.0,381,4,50.0,Pakistan,6 wickets,England,bowl
+503,2024-10-30,Sri Lanka,India,MCG,314,8,50.0,199,8,50.0,Sri Lanka,115 runs,India,bowl
+504,2025-02-20,Afghanistan,India,Gabba,386,8,50.0,311,3,50.0,Afghanistan,75 runs,India,bowl
+505,2023-04-28,Sri Lanka,West Indies,Eden Gardens,350,8,50.0,240,4,50.0,Sri Lanka,110 runs,Sri Lanka,bat
+506,2024-04-04,New Zealand,Australia,Eden Gardens,372,9,50.0,326,4,50.0,New Zealand,46 runs,New Zealand,bowl
+507,2024-05-20,New Zealand,Bangladesh,Lord's,385,3,50.0,171,8,50.0,New Zealand,214 runs,New Zealand,bowl
+508,2023-05-29,South Africa,England,Lord's,359,9,50.0,220,9,50.0,South Africa,139 runs,South Africa,bat
+509,2024-05-10,Afghanistan,England,Headingley,300,9,50.0,277,4,50.0,Afghanistan,23 runs,Afghanistan,bowl
+510,2025-10-30,Afghanistan,India,Wankhede,325,5,50.0,382,9,50.0,India,1 wickets,India,bat
+511,2023-08-01,Afghanistan,Pakistan,Newlands,351,9,50.0,306,6,50.0,Afghanistan,45 runs,Pakistan,bat
+512,2025-08-26,Bangladesh,South Africa,Lord's,366,3,50.0,240,6,50.0,Bangladesh,126 runs,Bangladesh,bowl
+513,2023-11-25,Australia,India,Wankhede,165,4,50.0,254,5,50.0,India,5 wickets,Australia,bowl
+514,2024-07-29,New Zealand,South Africa,MCG,373,3,50.0,278,8,50.0,New Zealand,95 runs,New Zealand,bowl
+515,2024-11-02,Australia,New Zealand,Lord's,205,5,50.0,243,8,50.0,New Zealand,2 wickets,Australia,bat
+516,2024-07-06,West Indies,South Africa,Headingley,388,4,50.0,333,4,50.0,West Indies,55 runs,West Indies,bowl
+517,2025-07-29,Bangladesh,Sri Lanka,MCG,263,6,50.0,330,6,50.0,Sri Lanka,4 wickets,Bangladesh,bat
+518,2023-04-26,West Indies,Afghanistan,Newlands,272,8,50.0,256,3,50.0,West Indies,16 runs,West Indies,bat
+519,2024-12-01,England,Sri Lanka,Gabba,393,4,50.0,370,5,50.0,England,23 runs,England,bat
+520,2025-04-17,India,Australia,Old Trafford,299,9,50.0,368,3,50.0,Australia,7 wickets,Australia,bowl
+521,2024-03-20,New Zealand,India,Lord's,364,9,50.0,305,10,43.100265855143704,New Zealand,59 runs,India,bowl
+522,2024-11-12,Australia,Bangladesh,MCG,302,6,50.0,307,8,50.0,Bangladesh,2 wickets,Bangladesh,bat
+523,2024-12-29,Sri Lanka,New Zealand,SCG,274,4,50.0,371,7,50.0,New Zealand,3 wickets,Sri Lanka,bat
+524,2023-08-31,Bangladesh,West Indies,SCG,350,7,50.0,208,5,50.0,Bangladesh,142 runs,West Indies,bat
+525,2023-12-12,Pakistan,Australia,Headingley,314,3,50.0,178,8,50.0,Pakistan,136 runs,Australia,bat
+526,2023-11-19,India,England,SCG,297,10,45.97495622474463,161,7,50.0,India,136 runs,India,bowl
+527,2024-04-18,South Africa,Bangladesh,Lord's,288,5,50.0,265,8,50.0,South Africa,23 runs,Bangladesh,bat
+528,2024-08-13,Afghanistan,South Africa,SCG,340,10,42.16234557462798,339,7,50.0,Afghanistan,1 runs,South Africa,bat
+529,2023-07-24,New Zealand,Sri Lanka,Wankhede,400,3,50.0,187,9,50.0,New Zealand,213 runs,New Zealand,bat
+530,2025-07-05,Afghanistan,England,Wankhede,324,10,40.6307027925259,279,5,50.0,Afghanistan,45 runs,England,bat
+531,2022-12-10,Afghanistan,Australia,MCG,260,9,50.0,262,4,50.0,Australia,6 wickets,Australia,bat
+532,2025-09-20,New Zealand,Afghanistan,Wankhede,253,8,50.0,306,9,50.0,Afghanistan,1 wickets,Afghanistan,bowl
+533,2025-06-21,Afghanistan,England,Gabba,337,9,50.0,172,6,50.0,Afghanistan,165 runs,England,bowl
+534,2022-12-29,Pakistan,New Zealand,Newlands,226,7,50.0,310,4,50.0,New Zealand,6 wickets,Pakistan,bowl
+535,2022-12-12,West Indies,Sri Lanka,Lord's,368,6,50.0,191,5,50.0,West Indies,177 runs,West Indies,bowl
+536,2024-04-21,India,South Africa,Lord's,218,8,50.0,210,4,50.0,India,8 runs,South Africa,bowl
+537,2024-10-29,India,West Indies,Wankhede,180,9,50.0,260,3,50.0,West Indies,7 wickets,India,bowl
+538,2025-04-13,West Indies,Sri Lanka,The Oval,187,8,50.0,396,9,50.0,Sri Lanka,1 wickets,West Indies,bat
+539,2025-05-02,South Africa,Pakistan,SCG,393,5,50.0,259,5,50.0,South Africa,134 runs,South Africa,bowl
+540,2024-08-17,Australia,England,Wankhede,362,9,50.0,302,10,43.43301166435546,Australia,60 runs,England,bowl
+541,2024-11-06,Afghanistan,West Indies,Old Trafford,371,3,50.0,395,10,47.408930312107785,West Indies,0 wickets,Afghanistan,bat
+542,2025-09-29,South Africa,Australia,SCG,336,6,50.0,384,3,50.0,Australia,7 wickets,Australia,bowl
+543,2025-08-18,West Indies,India,Gabba,194,8,50.0,392,8,50.0,India,2 wickets,West Indies,bowl
+544,2025-09-16,Australia,New Zealand,Lord's,341,3,50.0,182,3,50.0,Australia,159 runs,New Zealand,bowl
+545,2024-05-16,West Indies,England,The Oval,276,3,50.0,268,10,35.630052695976254,West Indies,8 runs,West Indies,bowl
+546,2023-05-27,India,Sri Lanka,Eden Gardens,241,5,50.0,167,7,50.0,India,74 runs,India,bat
+547,2023-05-10,England,Sri Lanka,Newlands,285,10,44.61640278731502,150,4,50.0,England,135 runs,Sri Lanka,bowl
+548,2023-11-01,West Indies,Pakistan,SCG,300,7,50.0,290,3,50.0,West Indies,10 runs,Pakistan,bat
+549,2025-09-03,West Indies,Sri Lanka,Headingley,193,5,50.0,340,9,50.0,Sri Lanka,1 wickets,West Indies,bowl
+550,2023-08-06,New Zealand,Sri Lanka,Old Trafford,190,9,50.0,178,7,50.0,New Zealand,12 runs,New Zealand,bowl
+551,2023-11-14,South Africa,Bangladesh,Wankhede,196,8,50.0,347,8,50.0,Bangladesh,2 wickets,Bangladesh,bat
+552,2023-04-15,Sri Lanka,Pakistan,Gabba,332,5,50.0,266,4,50.0,Sri Lanka,66 runs,Sri Lanka,bowl
+553,2025-02-13,England,India,SCG,292,8,50.0,202,4,50.0,England,90 runs,England,bat
+554,2023-02-25,Pakistan,Bangladesh,The Oval,327,8,50.0,350,7,50.0,Bangladesh,3 wickets,Pakistan,bat
+555,2024-11-08,Afghanistan,Bangladesh,SCG,276,4,50.0,158,7,50.0,Afghanistan,118 runs,Afghanistan,bat
+556,2023-02-24,England,South Africa,SCG,190,7,50.0,329,7,50.0,South Africa,3 wickets,England,bat
+557,2024-06-16,Pakistan,Australia,The Oval,157,10,37.69674315034212,171,4,50.0,Australia,6 wickets,Pakistan,bowl
+558,2024-04-24,India,West Indies,Wankhede,315,9,50.0,375,10,49.29372305856755,West Indies,0 wickets,West Indies,bat
+559,2023-02-18,West Indies,Australia,MCG,233,9,50.0,175,6,50.0,West Indies,58 runs,Australia,bowl
+560,2024-01-15,West Indies,Sri Lanka,MCG,162,9,50.0,150,5,50.0,West Indies,12 runs,Sri Lanka,bat
+561,2023-09-17,South Africa,Bangladesh,Gabba,348,5,50.0,227,6,50.0,South Africa,121 runs,Bangladesh,bowl
+562,2025-01-17,South Africa,Australia,SCG,170,9,50.0,225,9,50.0,Australia,1 wickets,Australia,bat
+563,2024-10-23,South Africa,New Zealand,Lord's,245,9,50.0,302,3,50.0,New Zealand,7 wickets,South Africa,bat
+564,2024-11-22,South Africa,New Zealand,Lord's,216,9,50.0,382,10,38.81929283437159,New Zealand,0 wickets,South Africa,bowl
+565,2024-07-13,Pakistan,New Zealand,SCG,399,6,50.0,312,8,50.0,Pakistan,87 runs,New Zealand,bat
+566,2024-01-22,Pakistan,Afghanistan,Newlands,180,3,50.0,358,9,50.0,Afghanistan,1 wickets,Pakistan,bowl
+567,2025-02-16,India,Afghanistan,Lord's,284,7,50.0,390,7,50.0,Afghanistan,3 wickets,Afghanistan,bat
+568,2023-12-14,New Zealand,Pakistan,Lord's,320,5,50.0,151,6,50.0,New Zealand,169 runs,Pakistan,bat
+569,2024-08-25,India,Australia,Newlands,173,8,50.0,367,6,50.0,Australia,4 wickets,India,bat
+570,2023-01-15,West Indies,Afghanistan,Gabba,320,8,50.0,276,6,50.0,West Indies,44 runs,West Indies,bat
+571,2023-07-28,Pakistan,England,SCG,286,9,50.0,283,3,50.0,Pakistan,3 runs,Pakistan,bowl
+572,2025-02-08,India,Pakistan,MCG,244,3,50.0,400,7,50.0,Pakistan,3 wickets,India,bat
+573,2025-04-03,England,West Indies,Wankhede,190,3,50.0,370,9,50.0,West Indies,1 wickets,West Indies,bat
+574,2024-08-31,Afghanistan,Sri Lanka,Wankhede,309,8,50.0,265,3,50.0,Afghanistan,44 runs,Sri Lanka,bat
+575,2023-08-13,Australia,Afghanistan,MCG,199,7,50.0,351,6,50.0,Afghanistan,4 wickets,Afghanistan,bat
+576,2025-01-13,Pakistan,Sri Lanka,Gabba,159,8,50.0,302,4,50.0,Sri Lanka,6 wickets,Sri Lanka,bat
+577,2025-10-12,South Africa,Sri Lanka,Wankhede,184,7,50.0,185,8,50.0,Sri Lanka,2 wickets,Sri Lanka,bowl
+578,2023-07-12,South Africa,New Zealand,Lord's,210,3,50.0,340,7,50.0,New Zealand,3 wickets,New Zealand,bowl
+579,2025-05-14,India,South Africa,Wankhede,321,4,50.0,282,4,50.0,India,39 runs,India,bat
+580,2023-10-01,Pakistan,England,The Oval,167,7,50.0,383,5,50.0,England,5 wickets,England,bat
+581,2024-02-27,South Africa,India,Lord's,186,5,50.0,366,9,50.0,India,1 wickets,India,bowl
+582,2024-05-28,Afghanistan,South Africa,Gabba,233,4,50.0,156,3,50.0,Afghanistan,77 runs,South Africa,bat
+583,2023-07-02,Pakistan,New Zealand,Old Trafford,375,4,50.0,183,10,42.86961991209935,Pakistan,192 runs,Pakistan,bat
+584,2023-11-05,Bangladesh,England,The Oval,291,4,50.0,291,8,50.0,Tie,Tie,Bangladesh,bat
+585,2023-01-31,Afghanistan,New Zealand,Gabba,163,5,50.0,226,6,50.0,New Zealand,4 wickets,New Zealand,bowl
+586,2025-06-22,India,Bangladesh,The Oval,253,4,50.0,337,5,50.0,Bangladesh,5 wickets,India,bat
+587,2024-11-15,South Africa,Australia,SCG,192,10,46.481300594985086,249,10,44.2678489107758,Australia,0 wickets,Australia,bowl
+588,2025-05-04,Pakistan,Sri Lanka,MCG,161,7,50.0,185,8,50.0,Sri Lanka,2 wickets,Pakistan,bowl
+589,2025-09-28,India,England,Headingley,278,6,50.0,331,3,50.0,England,7 wickets,England,bowl
+590,2023-09-01,England,Bangladesh,Headingley,287,8,50.0,228,5,50.0,England,59 runs,Bangladesh,bowl
+591,2025-05-27,Pakistan,Australia,The Oval,235,9,50.0,230,3,50.0,Pakistan,5 runs,Australia,bat
+592,2022-12-25,England,Afghanistan,The Oval,389,3,50.0,269,9,50.0,England,120 runs,Afghanistan,bat
+593,2025-04-21,West Indies,South Africa,Old Trafford,397,6,50.0,247,3,50.0,West Indies,150 runs,West Indies,bowl
+594,2025-10-31,West Indies,England,SCG,399,5,50.0,170,5,50.0,West Indies,229 runs,England,bowl
+595,2025-10-14,India,Afghanistan,Old Trafford,376,8,50.0,342,6,50.0,India,34 runs,Afghanistan,bowl
+596,2023-12-28,Pakistan,New Zealand,Gabba,310,5,50.0,253,5,50.0,Pakistan,57 runs,New Zealand,bowl
+597,2025-02-09,England,Afghanistan,Lord's,345,8,50.0,256,10,37.57277595856655,England,89 runs,England,bowl
+598,2025-02-05,India,Bangladesh,Wankhede,326,3,50.0,366,4,50.0,Bangladesh,6 wickets,Bangladesh,bowl
+599,2023-08-02,Bangladesh,Pakistan,Eden Gardens,350,8,50.0,230,8,50.0,Bangladesh,120 runs,Pakistan,bowl
+600,2025-06-02,South Africa,Sri Lanka,Lord's,368,10,46.76509257876019,235,3,50.0,South Africa,133 runs,South Africa,bowl
+601,2024-09-10,Australia,Bangladesh,SCG,174,10,39.70784396543784,250,6,50.0,Bangladesh,4 wickets,Australia,bat
+602,2023-06-23,Pakistan,Bangladesh,The Oval,159,4,50.0,259,9,50.0,Bangladesh,1 wickets,Bangladesh,bat
+603,2024-06-03,Australia,India,Wankhede,307,4,50.0,374,9,50.0,India,1 wickets,India,bowl
+604,2025-08-22,Australia,South Africa,Eden Gardens,207,8,50.0,154,9,50.0,Australia,53 runs,Australia,bowl
+605,2024-10-29,England,New Zealand,Lord's,240,4,50.0,188,4,50.0,England,52 runs,New Zealand,bat
+606,2023-04-23,Bangladesh,West Indies,SCG,270,7,50.0,161,7,50.0,Bangladesh,109 runs,West Indies,bowl
+607,2023-05-11,Australia,West Indies,Old Trafford,288,6,50.0,245,6,50.0,Australia,43 runs,West Indies,bat
+608,2024-11-11,West Indies,India,Newlands,326,8,50.0,180,6,50.0,West Indies,146 runs,West Indies,bat
+609,2025-02-19,South Africa,England,MCG,175,9,50.0,191,5,50.0,England,5 wickets,South Africa,bat
+610,2023-09-18,Australia,India,Lord's,258,5,50.0,198,6,50.0,Australia,60 runs,Australia,bat
+611,2024-08-24,England,Sri Lanka,SCG,271,7,50.0,297,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bowl
+612,2023-01-31,South Africa,Bangladesh,MCG,363,7,50.0,342,5,50.0,South Africa,21 runs,Bangladesh,bat
+613,2023-02-12,England,Afghanistan,Eden Gardens,366,7,50.0,182,5,50.0,England,184 runs,England,bowl
+614,2025-06-18,South Africa,England,Gabba,283,6,50.0,384,10,45.2007274975563,England,0 wickets,England,bowl
+615,2025-09-01,Afghanistan,India,Headingley,230,4,50.0,160,8,50.0,Afghanistan,70 runs,India,bowl
+616,2023-06-16,West Indies,Sri Lanka,Wankhede,344,8,50.0,212,3,50.0,West Indies,132 runs,West Indies,bat
+617,2023-07-04,New Zealand,Afghanistan,Gabba,214,9,50.0,272,5,50.0,Afghanistan,5 wickets,New Zealand,bowl
+618,2023-10-07,England,Bangladesh,Eden Gardens,273,5,50.0,234,5,50.0,England,39 runs,Bangladesh,bowl
+619,2025-03-23,Pakistan,England,Eden Gardens,221,8,50.0,344,4,50.0,England,6 wickets,England,bowl
+620,2023-07-11,India,Bangladesh,The Oval,219,5,50.0,210,4,50.0,India,9 runs,India,bowl
+621,2023-10-30,Pakistan,South Africa,MCG,397,5,50.0,198,10,37.078826597477445,Pakistan,199 runs,Pakistan,bat
+622,2025-07-02,Bangladesh,New Zealand,SCG,368,10,41.16920720793453,251,7,50.0,Bangladesh,117 runs,Bangladesh,bowl
+623,2024-04-10,West Indies,Australia,Newlands,393,7,50.0,217,8,50.0,West Indies,176 runs,West Indies,bat
+624,2025-08-15,South Africa,Sri Lanka,Headingley,266,6,50.0,350,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bowl
+625,2024-11-12,India,Bangladesh,Headingley,291,6,50.0,164,10,43.14993067494977,India,127 runs,India,bat
+626,2024-01-02,West Indies,New Zealand,The Oval,281,7,50.0,178,5,50.0,West Indies,103 runs,New Zealand,bowl
+627,2025-10-07,Afghanistan,England,Eden Gardens,164,9,50.0,212,7,50.0,England,3 wickets,England,bowl
+628,2023-06-26,England,Sri Lanka,Gabba,395,6,50.0,180,8,50.0,England,215 runs,England,bowl
+629,2023-10-28,India,New Zealand,Wankhede,304,4,50.0,217,3,50.0,India,87 runs,New Zealand,bowl
+630,2023-05-05,West Indies,Bangladesh,The Oval,246,6,50.0,220,9,50.0,West Indies,26 runs,Bangladesh,bat
+631,2023-12-21,India,Sri Lanka,SCG,175,7,50.0,323,7,50.0,Sri Lanka,3 wickets,Sri Lanka,bowl
+632,2024-11-26,Afghanistan,New Zealand,Old Trafford,184,8,50.0,207,7,50.0,New Zealand,3 wickets,New Zealand,bat
+633,2023-03-22,Sri Lanka,West Indies,Wankhede,153,8,50.0,275,9,50.0,West Indies,1 wickets,West Indies,bowl
+634,2023-06-03,India,South Africa,The Oval,369,7,50.0,393,4,50.0,South Africa,6 wickets,India,bowl
+635,2024-10-15,South Africa,New Zealand,Gabba,288,9,50.0,228,5,50.0,South Africa,60 runs,New Zealand,bowl
+636,2025-05-31,West Indies,South Africa,MCG,161,8,50.0,263,10,41.35848342953301,South Africa,0 wickets,South Africa,bat
+637,2024-10-09,Sri Lanka,Afghanistan,Old Trafford,331,8,50.0,294,9,50.0,Sri Lanka,37 runs,Sri Lanka,bat
+638,2025-05-18,South Africa,England,Eden Gardens,387,3,50.0,243,3,50.0,South Africa,144 runs,England,bat
+639,2023-01-19,New Zealand,Australia,MCG,327,6,50.0,264,4,50.0,New Zealand,63 runs,Australia,bowl
+640,2025-02-01,England,Australia,The Oval,198,10,45.10775482594442,253,4,50.0,Australia,6 wickets,England,bat
+641,2023-04-23,West Indies,Australia,The Oval,216,5,50.0,329,9,50.0,Australia,1 wickets,Australia,bat
+642,2025-04-11,South Africa,West Indies,Eden Gardens,295,9,50.0,314,4,50.0,West Indies,6 wickets,South Africa,bat
+643,2024-12-01,Bangladesh,Afghanistan,The Oval,352,7,50.0,235,7,50.0,Bangladesh,117 runs,Bangladesh,bat
+644,2023-04-19,Pakistan,Bangladesh,Gabba,395,6,50.0,390,9,50.0,Pakistan,5 runs,Pakistan,bat
+645,2025-08-11,New Zealand,Bangladesh,Gabba,247,4,50.0,377,5,50.0,Bangladesh,5 wickets,New Zealand,bat
+646,2024-09-20,England,Sri Lanka,Eden Gardens,204,10,48.742502419400665,330,7,50.0,Sri Lanka,3 wickets,England,bowl
+647,2022-12-29,Bangladesh,Sri Lanka,Newlands,354,7,50.0,169,7,50.0,Bangladesh,185 runs,Bangladesh,bat
+648,2023-06-18,South Africa,West Indies,Wankhede,396,8,50.0,267,7,50.0,South Africa,129 runs,South Africa,bowl
+649,2024-02-09,Sri Lanka,West Indies,Wankhede,200,10,36.814801672318616,202,3,50.0,West Indies,7 wickets,West Indies,bowl
+650,2024-08-02,Pakistan,Australia,Lord's,227,9,50.0,380,8,50.0,Australia,2 wickets,Pakistan,bowl
+651,2023-02-19,England,Sri Lanka,Gabba,243,7,50.0,185,9,50.0,England,58 runs,Sri Lanka,bat
+652,2025-07-16,India,Australia,MCG,224,6,50.0,232,10,49.667840840390795,Australia,0 wickets,Australia,bowl
+653,2024-01-05,New Zealand,India,The Oval,375,10,45.9375913575295,232,5,50.0,New Zealand,143 runs,New Zealand,bowl
+654,2024-09-07,England,Sri Lanka,Old Trafford,271,3,50.0,353,3,50.0,Sri Lanka,7 wickets,England,bat
+655,2025-11-08,India,Bangladesh,Newlands,377,8,50.0,313,5,50.0,India,64 runs,Bangladesh,bowl
+656,2024-05-20,Sri Lanka,Bangladesh,Old Trafford,225,9,50.0,156,6,50.0,Sri Lanka,69 runs,Sri Lanka,bat
+657,2024-04-15,India,England,Headingley,316,6,50.0,295,5,50.0,India,21 runs,India,bowl
+658,2023-04-14,Australia,West Indies,MCG,358,7,50.0,277,8,50.0,Australia,81 runs,Australia,bat
+659,2024-11-18,South Africa,Australia,Eden Gardens,185,5,50.0,151,3,50.0,South Africa,34 runs,South Africa,bat
+660,2024-03-03,Afghanistan,Pakistan,SCG,151,6,50.0,173,10,48.84927283920987,Pakistan,0 wickets,Afghanistan,bat
+661,2025-01-09,South Africa,Pakistan,MCG,155,4,50.0,350,8,50.0,Pakistan,2 wickets,South Africa,bowl
+662,2023-02-09,Pakistan,Afghanistan,Old Trafford,283,7,50.0,164,6,50.0,Pakistan,119 runs,Afghanistan,bowl
+663,2023-06-01,Australia,India,Newlands,337,10,35.95870858016464,302,5,50.0,Australia,35 runs,Australia,bat
+664,2024-10-23,England,South Africa,Gabba,207,10,46.54699973140676,247,3,50.0,South Africa,7 wickets,South Africa,bat
+665,2022-12-17,Afghanistan,Pakistan,Headingley,333,4,50.0,372,9,50.0,Pakistan,1 wickets,Afghanistan,bat
+666,2025-05-15,South Africa,Australia,Lord's,206,5,50.0,393,3,50.0,Australia,7 wickets,South Africa,bat
+667,2024-04-27,New Zealand,England,Old Trafford,180,8,50.0,248,5,50.0,England,5 wickets,New Zealand,bat
+668,2022-11-22,Australia,Sri Lanka,Gabba,315,7,50.0,229,10,36.19193432327027,Australia,86 runs,Sri Lanka,bowl
+669,2025-04-10,South Africa,New Zealand,Headingley,242,5,50.0,199,9,50.0,South Africa,43 runs,South Africa,bat
+670,2025-11-14,Australia,Bangladesh,Wankhede,195,8,50.0,207,8,50.0,Bangladesh,2 wickets,Bangladesh,bat
+671,2022-12-17,Pakistan,South Africa,The Oval,320,5,50.0,358,7,50.0,South Africa,3 wickets,South Africa,bat
+672,2025-06-02,Australia,Pakistan,SCG,363,9,50.0,259,5,50.0,Australia,104 runs,Australia,bat
+673,2023-08-14,Pakistan,Afghanistan,MCG,308,4,50.0,327,8,50.0,Afghanistan,2 wickets,Pakistan,bowl
+674,2023-06-19,Sri Lanka,Afghanistan,Gabba,321,9,50.0,297,5,50.0,Sri Lanka,24 runs,Sri Lanka,bat
+675,2024-07-29,Sri Lanka,England,Eden Gardens,342,7,50.0,388,6,50.0,England,4 wickets,England,bowl
+676,2025-04-23,England,Pakistan,Lord's,164,10,37.83211595145396,247,3,50.0,Pakistan,7 wickets,Pakistan,bat
+677,2023-08-13,England,Pakistan,The Oval,298,10,37.642075331368254,161,7,50.0,England,137 runs,Pakistan,bat
+678,2024-09-13,South Africa,Australia,Old Trafford,190,8,50.0,259,6,50.0,Australia,4 wickets,Australia,bat
+679,2023-12-11,England,Australia,Headingley,273,8,50.0,362,4,50.0,Australia,6 wickets,England,bowl
+680,2024-03-23,Afghanistan,England,MCG,396,6,50.0,262,6,50.0,Afghanistan,134 runs,Afghanistan,bowl
+681,2023-12-12,New Zealand,Afghanistan,Newlands,301,7,50.0,178,6,50.0,New Zealand,123 runs,Afghanistan,bat
+682,2025-01-08,Australia,Afghanistan,MCG,180,5,50.0,296,6,50.0,Afghanistan,4 wickets,Australia,bat
+683,2023-11-01,Sri Lanka,New Zealand,Newlands,223,8,50.0,343,7,50.0,New Zealand,3 wickets,New Zealand,bowl
+684,2025-06-23,Australia,Afghanistan,Eden Gardens,361,3,50.0,256,7,50.0,Australia,105 runs,Afghanistan,bowl
+685,2025-07-16,New Zealand,Afghanistan,The Oval,345,8,50.0,266,9,50.0,New Zealand,79 runs,Afghanistan,bowl
+686,2023-10-23,Pakistan,Sri Lanka,Gabba,180,7,50.0,321,9,50.0,Sri Lanka,1 wickets,Pakistan,bowl
+687,2024-06-21,Pakistan,South Africa,MCG,166,6,50.0,358,7,50.0,South Africa,3 wickets,Pakistan,bowl
+688,2023-12-25,South Africa,India,Wankhede,188,9,50.0,278,4,50.0,India,6 wickets,India,bat
+689,2025-07-06,Sri Lanka,West Indies,MCG,320,7,50.0,258,10,44.90969554732047,Sri Lanka,62 runs,West Indies,bat
+690,2024-05-07,Australia,Bangladesh,Lord's,197,5,50.0,280,7,50.0,Bangladesh,3 wickets,Bangladesh,bowl
+691,2025-04-25,India,New Zealand,SCG,303,10,48.599792915916225,177,10,41.388007028012495,India,126 runs,India,bowl
+692,2025-03-31,Australia,Pakistan,Lord's,168,6,50.0,270,5,50.0,Pakistan,5 wickets,Australia,bat
+693,2025-03-14,Bangladesh,Sri Lanka,Newlands,269,9,50.0,356,3,50.0,Sri Lanka,7 wickets,Bangladesh,bat
+694,2023-03-31,Afghanistan,Pakistan,MCG,156,9,50.0,226,8,50.0,Pakistan,2 wickets,Pakistan,bowl
+695,2024-03-07,England,Sri Lanka,Wankhede,375,5,50.0,194,8,50.0,England,181 runs,England,bat
+696,2023-05-01,South Africa,Afghanistan,Gabba,290,6,50.0,380,9,50.0,Afghanistan,1 wickets,South Africa,bat
+697,2024-02-11,New Zealand,West Indies,The Oval,226,9,50.0,369,7,50.0,West Indies,3 wickets,New Zealand,bowl
+698,2023-03-16,Australia,Bangladesh,MCG,348,5,50.0,395,3,50.0,Bangladesh,7 wickets,Australia,bowl
+699,2025-04-04,Australia,West Indies,Wankhede,339,6,50.0,237,5,50.0,Australia,102 runs,West Indies,bat
+700,2025-06-30,India,West Indies,The Oval,361,6,50.0,261,8,50.0,India,100 runs,India,bowl
+701,2025-06-05,England,India,MCG,344,3,50.0,394,6,50.0,India,4 wickets,England,bowl
+702,2024-05-17,West Indies,Australia,Wankhede,267,3,50.0,249,8,50.0,West Indies,18 runs,West Indies,bat
+703,2024-01-11,Pakistan,New Zealand,Headingley,274,8,50.0,275,8,50.0,New Zealand,2 wickets,New Zealand,bat
+704,2025-03-23,South Africa,Sri Lanka,Lord's,194,4,50.0,352,5,50.0,Sri Lanka,5 wickets,Sri Lanka,bowl
+705,2023-04-25,New Zealand,Pakistan,Wankhede,330,5,50.0,395,10,46.74511892919941,Pakistan,0 wickets,Pakistan,bat
+706,2025-08-22,Bangladesh,Sri Lanka,The Oval,324,3,50.0,304,5,50.0,Bangladesh,20 runs,Sri Lanka,bowl
+707,2025-09-28,Australia,Afghanistan,Lord's,297,9,50.0,307,7,50.0,Afghanistan,3 wickets,Afghanistan,bat
+708,2023-03-20,Pakistan,New Zealand,Wankhede,378,10,35.361133321878874,239,10,46.01337232294415,Pakistan,139 runs,Pakistan,bat
+709,2024-09-24,England,Sri Lanka,Eden Gardens,295,8,50.0,341,9,50.0,Sri Lanka,1 wickets,England,bowl
+710,2024-12-09,England,Australia,The Oval,348,8,50.0,244,3,50.0,England,104 runs,Australia,bowl
+711,2023-03-17,England,Sri Lanka,Eden Gardens,393,10,38.82072159823674,233,7,50.0,England,160 runs,Sri Lanka,bat
+712,2025-03-19,New Zealand,Pakistan,Gabba,373,5,50.0,171,4,50.0,New Zealand,202 runs,Pakistan,bowl
+713,2024-11-07,Afghanistan,Australia,Eden Gardens,281,6,50.0,382,3,50.0,Australia,7 wickets,Australia,bat
+714,2023-08-17,Bangladesh,Sri Lanka,Old Trafford,393,3,50.0,345,8,50.0,Bangladesh,48 runs,Sri Lanka,bat
+715,2024-05-29,West Indies,Afghanistan,Headingley,239,9,50.0,336,7,50.0,Afghanistan,3 wickets,West Indies,bowl
+716,2025-08-11,England,Bangladesh,Lord's,385,9,50.0,356,6,50.0,England,29 runs,England,bat
+717,2024-12-09,New Zealand,Bangladesh,The Oval,221,6,50.0,319,3,50.0,Bangladesh,7 wickets,Bangladesh,bat
+718,2024-02-27,Afghanistan,Pakistan,Eden Gardens,223,4,50.0,170,3,50.0,Afghanistan,53 runs,Afghanistan,bat
+719,2023-05-22,Bangladesh,Sri Lanka,MCG,302,5,50.0,326,10,35.35890487798995,Sri Lanka,0 wickets,Sri Lanka,bowl
+720,2025-09-08,Bangladesh,India,Lord's,396,9,50.0,333,8,50.0,Bangladesh,63 runs,India,bowl
+721,2024-05-04,Afghanistan,New Zealand,Gabba,304,9,50.0,300,8,50.0,Afghanistan,4 runs,New Zealand,bowl
+722,2024-05-06,Australia,South Africa,Eden Gardens,188,5,50.0,239,6,50.0,South Africa,4 wickets,Australia,bat
+723,2024-05-23,Bangladesh,India,Headingley,281,3,50.0,167,10,44.01037186694516,Bangladesh,114 runs,India,bat
+724,2025-01-14,Afghanistan,India,Old Trafford,291,3,50.0,258,10,39.25623083709075,Afghanistan,33 runs,India,bowl
+725,2023-06-20,Australia,England,Lord's,181,6,50.0,215,7,50.0,England,3 wickets,England,bowl
+726,2023-09-16,England,Afghanistan,Gabba,258,4,50.0,333,10,44.083191329516424,Afghanistan,0 wickets,Afghanistan,bowl
+727,2024-06-05,Australia,West Indies,SCG,260,3,50.0,237,8,50.0,Australia,23 runs,Australia,bat
+728,2023-05-05,New Zealand,England,Gabba,276,8,50.0,183,8,50.0,New Zealand,93 runs,England,bat
+729,2025-10-25,England,Pakistan,Headingley,167,5,50.0,252,6,50.0,Pakistan,4 wickets,England,bat
+730,2022-12-23,India,South Africa,Wankhede,376,5,50.0,361,8,50.0,India,15 runs,India,bat
+731,2025-10-01,Sri Lanka,Afghanistan,The Oval,337,3,50.0,276,5,50.0,Sri Lanka,61 runs,Sri Lanka,bat
+732,2024-08-30,England,Pakistan,Old Trafford,266,9,50.0,223,4,50.0,England,43 runs,Pakistan,bowl
+733,2024-02-15,India,Pakistan,Wankhede,236,9,50.0,289,6,50.0,Pakistan,4 wickets,Pakistan,bowl
+734,2023-05-14,South Africa,Bangladesh,Wankhede,215,4,50.0,335,6,50.0,Bangladesh,4 wickets,South Africa,bowl
+735,2024-03-31,Pakistan,Australia,The Oval,189,5,50.0,169,3,50.0,Pakistan,20 runs,Australia,bat
+736,2024-09-27,Australia,Sri Lanka,The Oval,221,5,50.0,231,9,50.0,Sri Lanka,1 wickets,Australia,bowl
+737,2025-01-14,Pakistan,West Indies,MCG,387,6,50.0,196,7,50.0,Pakistan,191 runs,West Indies,bat
+738,2024-12-29,Afghanistan,South Africa,Newlands,216,4,50.0,294,4,50.0,South Africa,6 wickets,South Africa,bat
+739,2025-02-26,South Africa,Pakistan,Eden Gardens,318,5,50.0,159,3,50.0,South Africa,159 runs,South Africa,bowl
+740,2025-09-16,West Indies,India,Gabba,230,4,50.0,194,9,50.0,West Indies,36 runs,West Indies,bat
+741,2024-05-18,Sri Lanka,Pakistan,Newlands,279,3,50.0,251,5,50.0,Sri Lanka,28 runs,Sri Lanka,bowl
+742,2025-11-15,New Zealand,England,Gabba,205,4,50.0,241,8,50.0,England,2 wickets,England,bowl
+743,2024-01-22,Australia,Pakistan,SCG,342,4,50.0,230,6,50.0,Australia,112 runs,Pakistan,bat
+744,2023-02-06,Pakistan,West Indies,Headingley,274,4,50.0,238,7,50.0,Pakistan,36 runs,West Indies,bowl
+745,2025-10-11,India,Australia,The Oval,209,9,50.0,269,5,50.0,Australia,5 wickets,Australia,bowl
+746,2025-03-02,Sri Lanka,Afghanistan,The Oval,352,5,50.0,207,7,50.0,Sri Lanka,145 runs,Afghanistan,bat
+747,2024-05-27,Pakistan,New Zealand,Headingley,324,7,50.0,261,3,50.0,Pakistan,63 runs,Pakistan,bat
+748,2025-10-16,South Africa,Afghanistan,Headingley,391,6,50.0,241,10,44.18920340208277,South Africa,150 runs,South Africa,bat
+749,2025-10-17,Australia,India,Newlands,329,6,50.0,385,9,50.0,India,1 wickets,India,bowl
+750,2025-04-08,Bangladesh,New Zealand,Gabba,258,4,50.0,216,7,50.0,Bangladesh,42 runs,Bangladesh,bat
+751,2024-06-07,West Indies,New Zealand,Gabba,357,7,50.0,191,4,50.0,West Indies,166 runs,West Indies,bat
+752,2024-11-03,New Zealand,Sri Lanka,SCG,341,10,39.45482840769847,261,5,50.0,New Zealand,80 runs,Sri Lanka,bat
+753,2024-10-13,England,New Zealand,Old Trafford,227,8,50.0,239,10,43.397416878388896,New Zealand,0 wickets,New Zealand,bowl
+754,2024-11-19,South Africa,Bangladesh,Newlands,301,6,50.0,374,10,42.77872135388597,Bangladesh,0 wickets,South Africa,bat
+755,2024-04-19,West Indies,Afghanistan,Wankhede,249,5,50.0,281,4,50.0,Afghanistan,6 wickets,West Indies,bat
+756,2023-03-19,Australia,Sri Lanka,Lord's,225,5,50.0,342,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bowl
+757,2023-12-07,Pakistan,India,Headingley,205,6,50.0,262,5,50.0,India,5 wickets,Pakistan,bowl
+758,2025-05-31,New Zealand,Afghanistan,Gabba,193,4,50.0,291,10,47.39327113247481,Afghanistan,0 wickets,New Zealand,bat
+759,2025-09-07,Afghanistan,India,The Oval,156,6,50.0,308,3,50.0,India,7 wickets,Afghanistan,bowl
+760,2025-06-19,West Indies,South Africa,Gabba,348,4,50.0,220,5,50.0,West Indies,128 runs,West Indies,bowl
+761,2025-01-31,Bangladesh,West Indies,Newlands,280,10,45.919652395652456,319,7,50.0,West Indies,3 wickets,West Indies,bowl
+762,2024-03-30,South Africa,Sri Lanka,Lord's,251,5,50.0,284,6,50.0,Sri Lanka,4 wickets,Sri Lanka,bowl
+763,2023-03-02,Bangladesh,Australia,Wankhede,281,6,50.0,321,5,50.0,Australia,5 wickets,Australia,bowl
+764,2025-10-26,India,England,Eden Gardens,258,3,50.0,160,10,43.626378958197066,India,98 runs,India,bat
+765,2025-06-11,Pakistan,England,The Oval,324,8,50.0,276,4,50.0,Pakistan,48 runs,Pakistan,bowl
+766,2025-08-30,India,England,Wankhede,391,7,50.0,246,6,50.0,India,145 runs,England,bowl
+767,2024-07-27,Australia,India,Gabba,313,6,50.0,275,6,50.0,Australia,38 runs,Australia,bat
+768,2025-08-07,Pakistan,India,MCG,299,4,50.0,151,10,41.43187528383125,Pakistan,148 runs,India,bat
+769,2023-10-09,West Indies,Australia,The Oval,265,7,50.0,373,5,50.0,Australia,5 wickets,West Indies,bat
+770,2024-09-15,New Zealand,Bangladesh,Headingley,371,10,42.98845657338552,170,4,50.0,New Zealand,201 runs,Bangladesh,bat
+771,2025-05-10,Sri Lanka,New Zealand,SCG,262,4,50.0,304,7,50.0,New Zealand,3 wickets,Sri Lanka,bat
+772,2025-07-29,Afghanistan,Sri Lanka,Eden Gardens,190,7,50.0,347,3,50.0,Sri Lanka,7 wickets,Afghanistan,bowl
+773,2023-03-25,Sri Lanka,India,Eden Gardens,183,9,50.0,184,3,50.0,India,7 wickets,India,bowl
+774,2025-04-17,Pakistan,Bangladesh,MCG,204,3,50.0,205,10,35.66644864586308,Bangladesh,0 wickets,Bangladesh,bat
+775,2023-01-20,South Africa,New Zealand,Headingley,299,10,44.533657643926986,300,5,50.0,New Zealand,5 wickets,New Zealand,bat
+776,2023-09-14,South Africa,England,Wankhede,335,4,50.0,300,4,50.0,South Africa,35 runs,England,bowl
+777,2023-07-23,New Zealand,Bangladesh,Headingley,333,8,50.0,266,6,50.0,New Zealand,67 runs,Bangladesh,bat
+778,2023-08-22,Pakistan,Australia,Eden Gardens,318,4,50.0,154,7,50.0,Pakistan,164 runs,Pakistan,bowl
+779,2024-12-20,Afghanistan,Sri Lanka,Gabba,154,3,50.0,208,3,50.0,Sri Lanka,7 wickets,Sri Lanka,bowl
+780,2023-10-31,Australia,Bangladesh,Old Trafford,313,7,50.0,221,5,50.0,Australia,92 runs,Bangladesh,bat
+781,2024-05-18,India,West Indies,Lord's,296,9,50.0,209,8,50.0,India,87 runs,West Indies,bat
+782,2024-07-16,India,West Indies,Newlands,153,4,50.0,317,6,50.0,West Indies,4 wickets,West Indies,bat
+783,2025-08-03,New Zealand,India,Wankhede,364,5,50.0,340,6,50.0,New Zealand,24 runs,India,bat
+784,2023-01-09,New Zealand,Pakistan,Gabba,341,9,50.0,377,9,50.0,Pakistan,1 wickets,New Zealand,bowl
+785,2022-12-01,Afghanistan,India,Wankhede,302,3,50.0,288,3,50.0,Afghanistan,14 runs,Afghanistan,bowl
+786,2024-04-21,Australia,Bangladesh,Eden Gardens,302,9,50.0,210,5,50.0,Australia,92 runs,Australia,bowl
+787,2023-12-30,Pakistan,Sri Lanka,The Oval,340,6,50.0,183,9,50.0,Pakistan,157 runs,Pakistan,bowl
+788,2024-04-16,England,Australia,Lord's,185,4,50.0,210,3,50.0,Australia,7 wickets,Australia,bowl
+789,2024-11-28,England,Australia,Newlands,217,9,50.0,323,7,50.0,Australia,3 wickets,England,bowl
+790,2024-07-11,South Africa,Australia,The Oval,208,7,50.0,212,4,50.0,Australia,6 wickets,South Africa,bowl
+791,2023-05-20,India,South Africa,SCG,268,5,50.0,315,4,50.0,South Africa,6 wickets,South Africa,bowl
+792,2024-10-04,Sri Lanka,Bangladesh,Gabba,391,7,50.0,240,5,50.0,Sri Lanka,151 runs,Sri Lanka,bat
+793,2023-09-05,Pakistan,Afghanistan,Gabba,277,8,50.0,240,8,50.0,Pakistan,37 runs,Pakistan,bat
+794,2025-03-04,West Indies,New Zealand,The Oval,349,9,50.0,163,9,50.0,West Indies,186 runs,West Indies,bat
+795,2024-10-10,New Zealand,England,Gabba,210,7,50.0,234,8,50.0,England,2 wickets,New Zealand,bat
+796,2025-05-22,New Zealand,India,Gabba,188,7,50.0,204,10,46.60094115564792,India,0 wickets,New Zealand,bowl
+797,2024-04-07,South Africa,Afghanistan,Eden Gardens,272,6,50.0,294,8,50.0,Afghanistan,2 wickets,Afghanistan,bowl
+798,2025-06-19,Bangladesh,England,Old Trafford,179,8,50.0,357,4,50.0,England,6 wickets,England,bowl
+799,2025-05-24,England,Sri Lanka,Lord's,279,7,50.0,229,3,50.0,England,50 runs,England,bat
+800,2024-08-13,England,West Indies,Newlands,288,5,50.0,250,7,50.0,England,38 runs,England,bowl
+801,2023-02-13,West Indies,South Africa,The Oval,152,3,50.0,151,9,50.0,West Indies,1 runs,South Africa,bowl
+802,2024-03-10,Afghanistan,New Zealand,Lord's,205,8,50.0,197,9,50.0,Afghanistan,8 runs,New Zealand,bat
+803,2025-05-25,South Africa,Pakistan,Old Trafford,338,3,50.0,279,3,50.0,South Africa,59 runs,South Africa,bat
+804,2023-11-14,South Africa,Pakistan,Eden Gardens,391,10,45.48977789938845,344,4,50.0,South Africa,47 runs,Pakistan,bat
+805,2025-03-25,New Zealand,Australia,Gabba,224,8,50.0,238,8,50.0,Australia,2 wickets,New Zealand,bat
+806,2025-01-01,Afghanistan,Australia,Lord's,204,9,50.0,175,6,50.0,Afghanistan,29 runs,Afghanistan,bat
+807,2023-01-03,Australia,West Indies,The Oval,267,5,50.0,231,4,50.0,Australia,36 runs,Australia,bat
+808,2025-03-15,West Indies,Bangladesh,The Oval,228,3,50.0,369,8,50.0,Bangladesh,2 wickets,Bangladesh,bowl
+809,2024-01-31,Pakistan,Sri Lanka,SCG,324,6,50.0,172,6,50.0,Pakistan,152 runs,Pakistan,bowl
+810,2024-11-29,South Africa,New Zealand,Wankhede,221,9,50.0,165,7,50.0,South Africa,56 runs,South Africa,bat
+811,2023-01-07,South Africa,Pakistan,The Oval,282,5,50.0,359,10,46.982220900242176,Pakistan,0 wickets,South Africa,bat
+812,2024-08-17,Afghanistan,West Indies,Wankhede,376,9,50.0,275,5,50.0,Afghanistan,101 runs,Afghanistan,bowl
+813,2023-04-27,Bangladesh,New Zealand,The Oval,177,8,50.0,312,3,50.0,New Zealand,7 wickets,New Zealand,bat
+814,2023-10-19,New Zealand,India,MCG,384,10,48.46320678665262,150,4,50.0,New Zealand,234 runs,India,bowl
+815,2025-01-30,Australia,West Indies,Eden Gardens,301,7,50.0,315,6,50.0,West Indies,4 wickets,Australia,bat
+816,2024-06-30,New Zealand,Sri Lanka,Headingley,327,9,50.0,286,9,50.0,New Zealand,41 runs,New Zealand,bowl
+817,2024-07-03,Sri Lanka,India,Lord's,218,8,50.0,286,10,37.6026926592781,India,0 wickets,India,bat
+818,2023-12-19,New Zealand,Sri Lanka,The Oval,231,4,50.0,193,7,50.0,New Zealand,38 runs,New Zealand,bat
+819,2025-06-10,Sri Lanka,South Africa,The Oval,304,10,46.142928570646205,356,4,50.0,South Africa,6 wickets,South Africa,bat
+820,2024-10-21,South Africa,Pakistan,Wankhede,341,6,50.0,349,6,50.0,Pakistan,4 wickets,South Africa,bat
+821,2023-12-20,Afghanistan,India,Gabba,152,10,46.57713279204978,343,3,50.0,India,7 wickets,Afghanistan,bowl
+822,2024-10-25,South Africa,Pakistan,Lord's,205,8,50.0,298,4,50.0,Pakistan,6 wickets,South Africa,bat
+823,2025-01-19,Bangladesh,Afghanistan,Headingley,346,7,50.0,163,9,50.0,Bangladesh,183 runs,Bangladesh,bat
+824,2025-08-12,South Africa,England,Wankhede,242,6,50.0,299,5,50.0,England,5 wickets,South Africa,bowl
+825,2025-08-09,Australia,Sri Lanka,Headingley,322,10,38.695902600530935,394,3,50.0,Sri Lanka,7 wickets,Sri Lanka,bowl
+826,2024-05-25,Sri Lanka,Pakistan,Gabba,234,3,50.0,188,3,50.0,Sri Lanka,46 runs,Pakistan,bowl
+827,2022-12-15,India,New Zealand,Lord's,152,8,50.0,216,9,50.0,New Zealand,1 wickets,New Zealand,bat
+828,2023-07-28,Bangladesh,Sri Lanka,Headingley,346,10,38.699216006732065,208,9,50.0,Bangladesh,138 runs,Sri Lanka,bowl
+829,2023-08-15,West Indies,India,Headingley,395,10,43.41290269489624,246,4,50.0,West Indies,149 runs,India,bowl
+830,2024-03-05,England,South Africa,Newlands,400,10,38.98060140699128,258,8,50.0,England,142 runs,South Africa,bowl
+831,2024-09-26,Afghanistan,Sri Lanka,MCG,231,7,50.0,310,4,50.0,Sri Lanka,6 wickets,Afghanistan,bat
+832,2024-03-13,Australia,India,Eden Gardens,390,3,50.0,184,6,50.0,Australia,206 runs,Australia,bat
+833,2025-04-23,Sri Lanka,South Africa,Eden Gardens,276,6,50.0,234,9,50.0,Sri Lanka,42 runs,South Africa,bat
+834,2025-01-20,South Africa,West Indies,Newlands,307,3,50.0,325,8,50.0,West Indies,2 wickets,West Indies,bowl
+835,2025-02-15,Sri Lanka,New Zealand,Old Trafford,236,7,50.0,348,8,50.0,New Zealand,2 wickets,Sri Lanka,bat
+836,2024-08-15,West Indies,Sri Lanka,Wankhede,254,4,50.0,174,7,50.0,West Indies,80 runs,Sri Lanka,bowl
+837,2024-01-16,Australia,New Zealand,Old Trafford,249,10,44.55775561028452,396,4,50.0,New Zealand,6 wickets,Australia,bat
+838,2025-10-20,Pakistan,Afghanistan,Newlands,389,10,48.077278597308315,355,3,50.0,Pakistan,34 runs,Afghanistan,bowl
+839,2023-09-28,Australia,Bangladesh,The Oval,385,10,39.69233135088817,303,10,38.548520300572335,Australia,82 runs,Australia,bat
+840,2023-02-12,Pakistan,Afghanistan,Headingley,196,3,50.0,365,9,50.0,Afghanistan,1 wickets,Afghanistan,bat
+841,2023-08-29,South Africa,India,Headingley,369,7,50.0,387,6,50.0,India,4 wickets,India,bowl
+842,2024-05-06,New Zealand,Pakistan,Eden Gardens,172,6,50.0,168,5,50.0,New Zealand,4 runs,Pakistan,bowl
+843,2023-03-23,Afghanistan,Bangladesh,Newlands,312,9,50.0,312,5,50.0,Tie,Tie,Afghanistan,bat
+844,2025-03-12,West Indies,India,Headingley,339,6,50.0,241,10,44.02171689086079,West Indies,98 runs,India,bowl
+845,2023-10-22,South Africa,England,Eden Gardens,306,9,50.0,257,7,50.0,South Africa,49 runs,England,bat
+846,2024-02-05,Afghanistan,Bangladesh,SCG,226,5,50.0,188,5,50.0,Afghanistan,38 runs,Bangladesh,bowl
+847,2024-01-22,Pakistan,Sri Lanka,SCG,242,5,50.0,336,7,50.0,Sri Lanka,3 wickets,Pakistan,bat
+848,2025-02-27,New Zealand,Afghanistan,SCG,160,9,50.0,358,9,50.0,Afghanistan,1 wickets,Afghanistan,bowl
+849,2025-07-12,Australia,England,The Oval,358,10,39.58163447715506,373,3,50.0,England,7 wickets,England,bat
+850,2023-01-04,Bangladesh,England,Eden Gardens,153,3,50.0,207,10,49.03046336550056,England,0 wickets,England,bat
+851,2025-07-05,Bangladesh,New Zealand,SCG,373,3,50.0,289,5,50.0,Bangladesh,84 runs,New Zealand,bowl
+852,2024-07-12,New Zealand,Australia,Wankhede,366,8,50.0,349,8,50.0,New Zealand,17 runs,Australia,bat
+853,2024-03-28,South Africa,Sri Lanka,Headingley,270,10,38.7025905139259,232,5,50.0,South Africa,38 runs,South Africa,bat
+854,2023-12-01,Pakistan,Australia,Newlands,185,4,50.0,315,7,50.0,Australia,3 wickets,Pakistan,bat
+855,2024-09-18,Afghanistan,Bangladesh,Newlands,296,5,50.0,189,7,50.0,Afghanistan,107 runs,Afghanistan,bat
+856,2023-02-09,Australia,New Zealand,MCG,236,8,50.0,241,9,50.0,New Zealand,1 wickets,New Zealand,bat
+857,2023-03-11,Australia,West Indies,Gabba,327,10,45.80185572548366,278,5,50.0,Australia,49 runs,West Indies,bat
+858,2024-08-25,Sri Lanka,Australia,MCG,243,3,50.0,337,8,50.0,Australia,2 wickets,Sri Lanka,bat
+859,2025-10-15,South Africa,Bangladesh,Gabba,369,7,50.0,240,4,50.0,South Africa,129 runs,South Africa,bat
+860,2024-09-01,Afghanistan,West Indies,Lord's,351,9,50.0,388,8,50.0,West Indies,2 wickets,West Indies,bat
+861,2024-03-08,Australia,West Indies,SCG,330,10,48.620021279493024,370,5,50.0,West Indies,5 wickets,West Indies,bowl
+862,2025-01-10,Afghanistan,England,SCG,332,7,50.0,254,3,50.0,Afghanistan,78 runs,England,bat
+863,2025-08-01,Pakistan,New Zealand,Eden Gardens,250,3,50.0,399,7,50.0,New Zealand,3 wickets,New Zealand,bat
+864,2024-12-02,Bangladesh,South Africa,MCG,340,8,50.0,295,5,50.0,Bangladesh,45 runs,Bangladesh,bowl
+865,2023-08-30,South Africa,Bangladesh,Headingley,329,8,50.0,357,5,50.0,Bangladesh,5 wickets,Bangladesh,bat
+866,2023-07-19,West Indies,Afghanistan,Old Trafford,313,6,50.0,204,6,50.0,West Indies,109 runs,West Indies,bowl
+867,2025-06-28,South Africa,Bangladesh,SCG,306,5,50.0,286,8,50.0,South Africa,20 runs,South Africa,bowl
+868,2023-12-11,India,Afghanistan,Wankhede,317,3,50.0,236,7,50.0,India,81 runs,Afghanistan,bat
+869,2023-04-23,West Indies,England,Old Trafford,360,8,50.0,271,8,50.0,West Indies,89 runs,England,bat
+870,2025-07-23,Australia,Afghanistan,The Oval,338,8,50.0,245,6,50.0,Australia,93 runs,Australia,bowl
+871,2024-03-09,Afghanistan,Pakistan,Old Trafford,300,4,50.0,318,3,50.0,Pakistan,7 wickets,Pakistan,bat
+872,2024-12-25,New Zealand,South Africa,Wankhede,353,3,50.0,394,5,50.0,South Africa,5 wickets,New Zealand,bowl
+873,2025-08-28,New Zealand,South Africa,The Oval,255,10,43.04977338988165,251,8,50.0,New Zealand,4 runs,South Africa,bat
+874,2024-05-05,South Africa,Afghanistan,Wankhede,300,3,50.0,156,3,50.0,South Africa,144 runs,South Africa,bat
+875,2025-05-10,Pakistan,Afghanistan,The Oval,175,7,50.0,382,4,50.0,Afghanistan,6 wickets,Afghanistan,bat
+876,2025-03-04,Pakistan,Bangladesh,Eden Gardens,216,4,50.0,358,6,50.0,Bangladesh,4 wickets,Pakistan,bat
+877,2023-05-18,Australia,India,MCG,229,7,50.0,289,8,50.0,India,2 wickets,India,bowl
+878,2023-08-10,Bangladesh,Australia,The Oval,184,9,50.0,250,6,50.0,Australia,4 wickets,Bangladesh,bowl
+879,2023-03-06,Afghanistan,Bangladesh,MCG,300,9,50.0,213,5,50.0,Afghanistan,87 runs,Afghanistan,bat
+880,2024-04-05,Sri Lanka,Australia,Old Trafford,166,10,40.626797318730084,217,7,50.0,Australia,3 wickets,Australia,bat
+881,2024-03-28,West Indies,Bangladesh,Lord's,375,8,50.0,168,8,50.0,West Indies,207 runs,Bangladesh,bowl
+882,2025-01-15,South Africa,Bangladesh,Newlands,377,4,50.0,199,10,40.86130123004682,South Africa,178 runs,Bangladesh,bat
+883,2024-11-27,India,England,SCG,176,7,50.0,162,9,50.0,India,14 runs,India,bowl
+884,2024-03-12,Australia,West Indies,MCG,319,4,50.0,360,6,50.0,West Indies,4 wickets,West Indies,bowl
+885,2024-10-23,Australia,New Zealand,Headingley,179,7,50.0,314,4,50.0,New Zealand,6 wickets,New Zealand,bat
+886,2023-05-08,Afghanistan,Sri Lanka,Lord's,285,6,50.0,322,7,50.0,Sri Lanka,3 wickets,Afghanistan,bowl
+887,2025-01-30,Australia,South Africa,Eden Gardens,181,9,50.0,187,8,50.0,South Africa,2 wickets,Australia,bowl
+888,2023-11-11,India,New Zealand,The Oval,213,9,50.0,204,9,50.0,India,9 runs,India,bat
+889,2025-03-18,Pakistan,New Zealand,Eden Gardens,368,6,50.0,350,3,50.0,Pakistan,18 runs,New Zealand,bat
+890,2025-10-15,India,Australia,Headingley,275,8,50.0,386,9,50.0,Australia,1 wickets,India,bowl
+891,2023-06-13,Sri Lanka,Pakistan,SCG,158,8,50.0,363,6,50.0,Pakistan,4 wickets,Sri Lanka,bowl
+892,2024-03-30,New Zealand,Pakistan,The Oval,195,10,35.966642028987444,204,4,50.0,Pakistan,6 wickets,New Zealand,bowl
+893,2024-09-22,Bangladesh,South Africa,Eden Gardens,388,9,50.0,381,4,50.0,Bangladesh,7 runs,Bangladesh,bowl
+894,2023-04-20,South Africa,India,Headingley,391,5,50.0,238,4,50.0,South Africa,153 runs,South Africa,bowl
+895,2024-08-08,Australia,England,SCG,253,10,37.51251115830562,396,9,50.0,England,1 wickets,England,bowl
+896,2023-09-05,Australia,West Indies,Wankhede,191,3,50.0,182,9,50.0,Australia,9 runs,Australia,bat
+897,2023-09-15,Australia,England,Newlands,259,7,50.0,332,3,50.0,England,7 wickets,England,bat
+898,2025-06-30,Bangladesh,Afghanistan,Wankhede,321,6,50.0,177,9,50.0,Bangladesh,144 runs,Afghanistan,bat
+899,2025-03-10,New Zealand,South Africa,MCG,264,10,44.31894363601231,224,5,50.0,New Zealand,40 runs,South Africa,bowl
+900,2025-07-01,New Zealand,India,Newlands,370,7,50.0,353,9,50.0,New Zealand,17 runs,India,bat
+901,2022-12-06,New Zealand,South Africa,Headingley,327,7,50.0,377,9,50.0,South Africa,1 wickets,New Zealand,bat
+902,2025-07-08,New Zealand,Sri Lanka,SCG,242,5,50.0,161,10,43.266610263422415,New Zealand,81 runs,New Zealand,bat
+903,2023-07-03,New Zealand,West Indies,The Oval,233,4,50.0,228,5,50.0,New Zealand,5 runs,West Indies,bowl
+904,2023-03-01,Australia,India,Old Trafford,234,10,39.28276371784319,339,9,50.0,India,1 wickets,India,bat
+905,2023-05-13,Afghanistan,New Zealand,The Oval,252,6,50.0,315,6,50.0,New Zealand,4 wickets,Afghanistan,bowl
+906,2024-09-29,New Zealand,India,Newlands,350,6,50.0,344,5,50.0,New Zealand,6 runs,New Zealand,bowl
+907,2023-11-15,India,Bangladesh,Headingley,158,3,50.0,394,10,43.077525627955296,Bangladesh,0 wickets,Bangladesh,bat
+908,2022-11-24,Afghanistan,Pakistan,Newlands,293,8,50.0,380,3,50.0,Pakistan,7 wickets,Afghanistan,bat
+909,2023-05-12,Pakistan,Afghanistan,Old Trafford,313,3,50.0,162,7,50.0,Pakistan,151 runs,Afghanistan,bowl
+910,2025-01-17,Afghanistan,Bangladesh,Old Trafford,248,9,50.0,378,8,50.0,Bangladesh,2 wickets,Bangladesh,bowl
+911,2024-04-06,Pakistan,England,MCG,361,6,50.0,361,5,50.0,Tie,Tie,Pakistan,bowl
+912,2023-10-18,South Africa,Sri Lanka,Newlands,244,4,50.0,297,5,50.0,Sri Lanka,5 wickets,Sri Lanka,bat
+913,2022-12-24,England,Sri Lanka,Eden Gardens,232,8,50.0,221,6,50.0,England,11 runs,England,bowl
+914,2025-01-01,Bangladesh,Sri Lanka,Lord's,222,8,50.0,259,7,50.0,Sri Lanka,3 wickets,Sri Lanka,bowl
+915,2024-07-22,New Zealand,Afghanistan,Newlands,377,10,41.013479194422175,280,4,50.0,New Zealand,97 runs,New Zealand,bowl
+916,2023-12-25,Afghanistan,West Indies,MCG,348,5,50.0,262,10,41.67082539587669,Afghanistan,86 runs,West Indies,bowl
+917,2023-12-23,South Africa,Bangladesh,Lord's,171,6,50.0,334,7,50.0,Bangladesh,3 wickets,Bangladesh,bowl
+918,2024-04-02,Australia,Afghanistan,The Oval,365,5,50.0,322,5,50.0,Australia,43 runs,Australia,bowl
+919,2025-02-11,Sri Lanka,England,Gabba,208,7,50.0,194,9,50.0,Sri Lanka,14 runs,Sri Lanka,bowl
+920,2023-01-28,New Zealand,Australia,Eden Gardens,184,3,50.0,167,4,50.0,New Zealand,17 runs,New Zealand,bat
+921,2023-04-16,Pakistan,Australia,The Oval,252,7,50.0,191,6,50.0,Pakistan,61 runs,Australia,bat
+922,2024-09-30,England,Pakistan,Gabba,215,4,50.0,285,4,50.0,Pakistan,6 wickets,England,bowl
+923,2024-03-30,West Indies,South Africa,Wankhede,356,4,50.0,325,9,50.0,West Indies,31 runs,West Indies,bowl
+924,2025-09-04,Sri Lanka,Bangladesh,Eden Gardens,321,4,50.0,397,8,50.0,Bangladesh,2 wickets,Bangladesh,bat
+925,2025-02-07,Pakistan,England,Lord's,383,10,42.534810259084736,167,8,50.0,Pakistan,216 runs,England,bowl
+926,2023-05-02,New Zealand,West Indies,Newlands,178,10,40.77684345828639,278,10,36.168750367886815,West Indies,0 wickets,West Indies,bat
+927,2023-01-17,Sri Lanka,England,The Oval,157,4,50.0,352,8,50.0,England,2 wickets,England,bat
+928,2025-02-24,South Africa,West Indies,SCG,181,6,50.0,184,8,50.0,West Indies,2 wickets,West Indies,bat
+929,2024-02-08,West Indies,India,Wankhede,186,10,40.193896115767934,231,8,50.0,India,2 wickets,West Indies,bat
+930,2025-04-05,West Indies,New Zealand,MCG,208,10,35.492875301633276,181,9,50.0,West Indies,27 runs,New Zealand,bowl
+931,2024-03-12,West Indies,Sri Lanka,Eden Gardens,220,5,50.0,319,7,50.0,Sri Lanka,3 wickets,Sri Lanka,bat
+932,2023-02-10,Afghanistan,England,Newlands,250,9,50.0,291,5,50.0,England,5 wickets,Afghanistan,bat
+933,2023-07-24,New Zealand,Australia,SCG,310,10,39.389848569483284,155,9,50.0,New Zealand,155 runs,New Zealand,bat
+934,2025-08-28,Bangladesh,New Zealand,Gabba,161,7,50.0,252,5,50.0,New Zealand,5 wickets,New Zealand,bat
+935,2023-10-20,Afghanistan,South Africa,Newlands,347,10,35.589730734717364,248,8,50.0,Afghanistan,99 runs,South Africa,bat
+936,2024-06-14,Afghanistan,India,Eden Gardens,285,8,50.0,275,7,50.0,Afghanistan,10 runs,India,bat
+937,2022-12-30,Australia,Sri Lanka,MCG,388,8,50.0,257,9,50.0,Australia,131 runs,Australia,bat
+938,2022-12-09,Australia,West Indies,Lord's,356,5,50.0,321,10,48.68887222711999,Australia,35 runs,West Indies,bowl
+939,2025-02-20,Pakistan,Afghanistan,The Oval,387,5,50.0,257,4,50.0,Pakistan,130 runs,Afghanistan,bowl
+940,2024-08-11,Bangladesh,West Indies,The Oval,218,7,50.0,194,4,50.0,Bangladesh,24 runs,Bangladesh,bowl
+941,2023-03-19,West Indies,India,Newlands,398,3,50.0,246,4,50.0,West Indies,152 runs,India,bat
+942,2023-04-18,India,England,The Oval,213,8,50.0,264,9,50.0,England,1 wickets,India,bat
+943,2023-11-06,India,Afghanistan,Headingley,310,4,50.0,300,9,50.0,India,10 runs,Afghanistan,bowl
+944,2025-03-13,Afghanistan,India,MCG,306,4,50.0,157,7,50.0,Afghanistan,149 runs,Afghanistan,bat
+945,2023-02-09,Pakistan,Afghanistan,Headingley,218,6,50.0,185,8,50.0,Pakistan,33 runs,Pakistan,bowl
+946,2024-10-18,New Zealand,South Africa,Newlands,290,6,50.0,290,7,50.0,Tie,Tie,South Africa,bowl
+947,2025-09-20,India,Afghanistan,SCG,284,5,50.0,156,9,50.0,India,128 runs,Afghanistan,bat
+948,2023-02-15,India,Australia,MCG,302,5,50.0,249,6,50.0,India,53 runs,India,bowl
+949,2025-06-10,Sri Lanka,India,Lord's,349,6,50.0,285,3,50.0,Sri Lanka,64 runs,India,bat
+950,2024-03-28,Sri Lanka,India,SCG,331,8,50.0,368,10,44.177705637225216,India,0 wickets,Sri Lanka,bat
+951,2024-09-18,Afghanistan,Australia,Gabba,269,9,50.0,213,6,50.0,Afghanistan,56 runs,Afghanistan,bowl
+952,2022-12-02,Afghanistan,Sri Lanka,The Oval,281,10,49.36200657653408,206,8,50.0,Afghanistan,75 runs,Afghanistan,bat
+953,2023-01-20,England,West Indies,Gabba,204,9,50.0,186,8,50.0,England,18 runs,West Indies,bowl
+954,2023-02-01,Afghanistan,South Africa,Newlands,256,8,50.0,237,8,50.0,Afghanistan,19 runs,South Africa,bowl
+955,2025-10-03,Australia,India,Eden Gardens,242,10,42.81733658565247,152,4,50.0,Australia,90 runs,India,bat
+956,2025-01-24,India,West Indies,Headingley,396,4,50.0,276,8,50.0,India,120 runs,West Indies,bowl
+957,2024-05-28,Afghanistan,Australia,Wankhede,250,3,50.0,338,4,50.0,Australia,6 wickets,Afghanistan,bat
+958,2025-10-18,Bangladesh,Sri Lanka,Gabba,153,8,50.0,390,5,50.0,Sri Lanka,5 wickets,Bangladesh,bat
+959,2023-09-16,New Zealand,England,Newlands,196,8,50.0,281,10,44.172816994179584,England,0 wickets,England,bat
+960,2024-05-23,Sri Lanka,Afghanistan,Wankhede,318,5,50.0,341,9,50.0,Afghanistan,1 wickets,Sri Lanka,bowl
+961,2024-11-24,Afghanistan,Bangladesh,Wankhede,285,5,50.0,193,8,50.0,Afghanistan,92 runs,Bangladesh,bat
+962,2023-06-26,West Indies,Pakistan,Newlands,184,4,50.0,290,8,50.0,Pakistan,2 wickets,Pakistan,bat
+963,2023-10-27,Australia,West Indies,Old Trafford,263,7,50.0,304,7,50.0,West Indies,3 wickets,Australia,bat
+964,2023-01-18,South Africa,India,The Oval,271,6,50.0,398,4,50.0,India,6 wickets,South Africa,bat
+965,2025-04-17,England,Australia,Newlands,271,7,50.0,292,7,50.0,Australia,3 wickets,Australia,bat
+966,2025-10-06,New Zealand,Bangladesh,SCG,156,7,50.0,388,4,50.0,Bangladesh,6 wickets,Bangladesh,bat
+967,2025-08-04,New Zealand,South Africa,Eden Gardens,285,3,50.0,226,10,44.413209665522196,New Zealand,59 runs,New Zealand,bowl
+968,2023-04-16,New Zealand,Bangladesh,Eden Gardens,172,3,50.0,173,4,50.0,Bangladesh,6 wickets,New Zealand,bat
+969,2023-03-13,Bangladesh,India,The Oval,247,5,50.0,156,6,50.0,Bangladesh,91 runs,Bangladesh,bat
+970,2023-04-30,Bangladesh,Australia,Old Trafford,312,7,50.0,305,8,50.0,Bangladesh,7 runs,Australia,bowl
+971,2025-02-24,West Indies,Australia,Lord's,150,8,50.0,166,3,50.0,Australia,7 wickets,West Indies,bowl
+972,2025-05-23,England,South Africa,SCG,345,7,50.0,150,9,50.0,England,195 runs,England,bowl
+973,2022-11-27,India,South Africa,MCG,155,8,50.0,313,4,50.0,South Africa,6 wickets,South Africa,bat
+974,2023-10-05,New Zealand,South Africa,Lord's,386,8,50.0,224,7,50.0,New Zealand,162 runs,New Zealand,bat
+975,2024-03-19,Pakistan,Sri Lanka,MCG,291,6,50.0,366,3,50.0,Sri Lanka,7 wickets,Pakistan,bat
+976,2024-02-04,Sri Lanka,Afghanistan,Eden Gardens,287,3,50.0,354,4,50.0,Afghanistan,6 wickets,Sri Lanka,bowl
+977,2025-01-14,West Indies,Afghanistan,Newlands,287,5,50.0,213,7,50.0,West Indies,74 runs,Afghanistan,bat
+978,2023-05-05,West Indies,Bangladesh,Lord's,251,8,50.0,381,9,50.0,Bangladesh,1 wickets,Bangladesh,bowl
+979,2025-03-28,Australia,Bangladesh,Old Trafford,172,6,50.0,221,8,50.0,Bangladesh,2 wickets,Bangladesh,bowl
+980,2024-11-19,Pakistan,West Indies,Gabba,224,3,50.0,357,7,50.0,West Indies,3 wickets,Pakistan,bat
+981,2023-02-21,India,Pakistan,The Oval,233,10,40.01756819186498,240,5,50.0,Pakistan,5 wickets,India,bat
+982,2023-03-18,Afghanistan,Sri Lanka,Lord's,163,5,50.0,397,9,50.0,Sri Lanka,1 wickets,Afghanistan,bowl
+983,2023-10-12,New Zealand,England,Wankhede,274,6,50.0,392,3,50.0,England,7 wickets,New Zealand,bowl
+984,2025-09-11,West Indies,South Africa,Lord's,173,4,50.0,329,10,47.19459312689874,South Africa,0 wickets,West Indies,bat
+985,2024-02-07,West Indies,Sri Lanka,Old Trafford,368,6,50.0,316,8,50.0,West Indies,52 runs,Sri Lanka,bowl
+986,2024-09-27,Bangladesh,South Africa,Lord's,203,9,50.0,370,8,50.0,South Africa,2 wickets,Bangladesh,bat
+987,2025-07-10,Afghanistan,New Zealand,MCG,196,3,50.0,215,7,50.0,New Zealand,3 wickets,New Zealand,bowl
+988,2024-05-04,India,New Zealand,MCG,218,6,50.0,249,3,50.0,New Zealand,7 wickets,India,bowl
+989,2024-06-18,India,New Zealand,MCG,155,4,50.0,398,9,50.0,New Zealand,1 wickets,New Zealand,bowl
+990,2025-10-18,Australia,India,Gabba,249,6,50.0,217,10,43.74136881890939,Australia,32 runs,Australia,bat
+991,2023-04-03,Pakistan,New Zealand,MCG,228,8,50.0,269,9,50.0,New Zealand,1 wickets,New Zealand,bat
+992,2024-09-14,Sri Lanka,India,Old Trafford,172,7,50.0,365,5,50.0,India,5 wickets,India,bat
+993,2023-01-29,Pakistan,Afghanistan,Eden Gardens,215,5,50.0,339,4,50.0,Afghanistan,6 wickets,Pakistan,bat
+994,2024-12-16,West Indies,Sri Lanka,Old Trafford,254,7,50.0,227,7,50.0,West Indies,27 runs,Sri Lanka,bat
+995,2023-01-31,England,West Indies,Headingley,157,6,50.0,336,9,50.0,West Indies,1 wickets,West Indies,bat
+996,2025-03-03,Sri Lanka,Australia,Gabba,319,3,50.0,158,3,50.0,Sri Lanka,161 runs,Sri Lanka,bowl
+997,2024-11-06,India,New Zealand,Old Trafford,196,6,50.0,393,7,50.0,New Zealand,3 wickets,India,bowl
+998,2025-10-23,New Zealand,Pakistan,The Oval,376,6,50.0,195,6,50.0,New Zealand,181 runs,New Zealand,bat
+999,2025-07-31,Bangladesh,Sri Lanka,MCG,267,9,50.0,286,9,50.0,Sri Lanka,1 wickets,Sri Lanka,bowl
+1000,2025-05-18,South Africa,West Indies,Eden Gardens,262,9,50.0,309,10,46.87242384347974,West Indies,0 wickets,West Indies,bowl

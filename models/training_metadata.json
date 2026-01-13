@@ -1,0 +1,10 @@
+{
+  "training_date": "2025-11-17T03:40:33.699837",
+  "data_size": 53128,
+  "num_matches": 200,
+  "models_trained": [
+    "win_probability",
+    "momentum",
+    "partnership"
+  ]
+}
